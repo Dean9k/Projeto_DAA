@@ -1,0 +1,75 @@
+treino (10962, 232) | teste (3655, 232) | 210 numéricas + 22 nominais (categorias nativas)
+
+Validação cruzada (5 folds) - Macro F1:
+config     F1 validação  F1 treino  nº árvores | tempo
+A      0.4675 ± 0.0122     0.8207         507 | 107s   {'max_depth': 3, 'min_child_weight': 5, 'colsample_bytree': 0.5, 'reg_lambda': 1}
+B      0.4698 ± 0.0083     0.8882         411 | 90s   {'max_depth': 4, 'min_child_weight': 5, 'colsample_bytree': 0.5, 'reg_lambda': 1}
+C      0.4715 ± 0.0125     0.7939         575 | 125s   {'max_depth': 3, 'min_child_weight': 10, 'colsample_bytree': 0.3, 'reg_lambda': 5}
+D      0.4707 ± 0.0150     0.7343         731 | 110s   {'max_depth': 2, 'min_child_weight': 5, 'colsample_bytree': 0.5, 'reg_lambda': 1}
+
+Melhor: C {'max_depth': 3, 'min_child_weight': 10, 'colsample_bytree': 0.3, 'reg_lambda': 5} -> Macro F1 validação 0.4715 ± 0.0125 (treino 0.7939)
+Comparação: árvore 0.4106 (+0.0609) | Random Forest 0.4565 (+0.0150) | HistGB 0.4664 (+0.0051)
+
+Relatório por classe (out-of-fold):
+              precision    recall  f1-score   support
+
+       15-17      0.798     0.879     0.837       207
+       18-19      0.398     0.273     0.324       172
+       20-24      0.569     0.639     0.602       399
+       25-29      0.427     0.403     0.415       377
+       30-34      0.307     0.234     0.265       449
+       35-39      0.385     0.379     0.382       647
+       40-44      0.360     0.370     0.365       859
+       45-49      0.406     0.403     0.404       862
+       50-54      0.617     0.692     0.652       905
+       55-59      0.656     0.679     0.667      1014
+       60-64      0.587     0.672     0.627      1062
+       65-69      0.521     0.498     0.509      1040
+       70-74      0.357     0.392     0.374      1000
+       75-79      0.307     0.267     0.286       823
+       80-84      0.371     0.317     0.342       650
+         85+      0.525     0.474     0.498       496
+
+    accuracy                          0.479     10962
+   macro avg      0.474     0.473     0.472     10962
+weighted avg      0.471     0.479     0.474     10962
+
+Distância entre classe prevista e real: exata 47.9% | até 1 classe 85.5% | até 2 classes 96.1%
+
+Modelo final: 632 árvores por classe, treinado com todo o treino
+Top 15 variáveis por importância (ganho médio):
+IN15       0.0446
+PC1A       0.0368
+PC1E       0.0359
+PC1C       0.0322
+PC1D       0.0304
+PC1B       0.0302
+HA1C       0.0276
+HA1G       0.0273
+FT_PT      0.0240
+MAINSTAT   0.0202
+HA1B       0.0189
+AW1        0.0182
+HA2        0.0181
+HA1D       0.0165
+HA3        0.0143
+
+Submissão guardada em submissoes\4th_sub.csv (3655 linhas)
+Distribuição das previsões no teste vs. esperado pelas proporções do treino:
+            previstas_teste  esperadas (proporção do treino)
+ 0 (15-17)               71                               69
+ 1 (18-19)               34                               57
+ 2 (20-24)              149                              133
+ 3 (25-29)              125                              126
+ 4 (30-34)              135                              150
+ 5 (35-39)              198                              216
+ 6 (40-44)              285                              286
+ 7 (45-49)              308                              287
+ 8 (50-54)              322                              302
+ 9 (55-59)              344                              338
+10 (60-64)              415                              354
+11 (65-69)              338                              347
+12 (70-74)              385                              333
+13 (75-79)              251                              274
+14 (80-84)              158                              217
+15 (85+)                137                              165

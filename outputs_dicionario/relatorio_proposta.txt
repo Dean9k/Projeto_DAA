@@ -1,0 +1,447 @@
+Treino: (10962, 237)  |  Teste: (3655, 236)
+Escalas definidas: 32
+
+==========================================================================================
+1. RESUMO DA PROPOSTA
+==========================================================================================
+Colunas classificadas: 236 (sem contar AGE_RANGE)
+tipo
+binaria     87
+ordinal     82
+numerica    27
+nominal     26
+remover      5
+decompor     3
+auxiliar     2
+data         2
+duracao      2
+
+Colunas marcadas para revisão manual: 21
+
+==========================================================================================
+2. COLUNAS POR TIPO
+==========================================================================================
+
+[remover] (5):
+   PID, HHID, PROXY, COUNTRY, IN13
+
+[auxiliar] (2):
+   REFYEAR, REFMONTH
+
+[data] (2):
+   PA1, IN24
+
+[decompor] (3):
+   IN43, AL1, AL6
+
+[duracao] (2):
+   PE7, PE9
+
+[numerica] (27):
+   IN2, IN3, IN4, HHNBPERS_COD, HHNBPERS_0_13_COD, HH_ACT, HH_INACT, HO12_COD, HO34_COD, AM3, AM5, BM1
+   BM2, PE2, PE4, PE6, PE8, IN29, DH2, DH4, SK2, IN45, IN47, IN55
+   IN56, IN57, IN59
+
+[binaria] (87):
+   SEX, PARTNERS, IN1, FT_PT, IN6, IN7a, IN7b, IN7c, IN7d, IN7e, IN7f, IN7g
+   IN7h, HS2, CD1A, CD1B, CD1C, CD1D, CD1E, CD1F, CD1G, CD1H, CD1I, CD1J
+   CD1K, CD1L, CD1M, CD1N, CD1O, CD1P, AC1A, AC1B, AC1C, AC_IN1, AC_IN2, AW1
+   PL1, PL3, PC2, PC3, HA2, HA3, AM6A, AM6B, AM7, IN60, IN61, MD1
+   MD2, IN63, IN64, IN65, IN66, NT1, NT2, IN20, IN23, NT3, IN28, UN1A
+   UN1B, IN30, IN31, IN32, IN33, IN34, IN35, IN36, IN37, IN38, IN39, IN40
+   IN41, IN42, SK3, IN461, IN462, IN463, IN464, IN465, IN466, IN467, IC1, IN10
+   IN11, IN12, IN67
+
+[ordinal] agrupadas por escala:
+   bebidas_dia        -> AL3, AL5
+   cigarro_eletronico -> SK6
+   concordancia       -> IN50, IN51, IN52, IN53, IN54
+   desde_10_20        -> IN19
+   desde_12m          -> AM2, AM4
+   desde_dentista     -> AM1
+   desde_pa_2_3       -> PA5
+   desde_pa_3_5       -> PA2, PA3, PA4
+   desde_pa_5_10      -> PA6
+   desde_pa_6niveis   -> PA7_NAC, PA8_NAC
+   dias_alcool        -> AL2, AL4
+   dias_ausencia      -> AW2_COD
+   dificuldade        -> PL2, PL4, PL5, IN8, PL6, IN9, PL7, PL8, PL9_tot, PC1A, PC1B, PC1C, PC1D, PC1E, IN15, HA1A, HA1B, HA1C, HA1D, HA1E, HA1F, HA1G
+   dor                -> PN1
+   duracao_cat        -> PE3, PE5
+   escolaridade       -> HATLEVEL
+   escovagem          -> IN18
+   esforco_trabalho   -> PE1
+   exposicao_fumo     -> SK5
+   facilidade         -> SS3
+   freq_semanal       -> DH1, DH3, DH5, DH6, IN68, IN69, IN70, IN71
+   fumo_gravidez      -> IN27
+   horas_cuidar       -> IC3
+   interferencia      -> PN2
+   limitacao          -> HS3
+   necessidade        -> UN2A, UN2B, UN2C, UN2D
+   phq                -> MH1A, MH1B, MH1C, MH1D, MH1E, MH1F, MH1G, MH1H
+   preocupacao        -> SS2
+   quintil            -> HHINCOME
+   rede_social        -> SS1
+   saude_5            -> HS1, CD2
+   urbanizacao        -> DEG_URB
+
+[nominal] com as respetivas categorias (confirmar que não há ordem):
+   NUTS1 (3 valores): Continente:8092 | RA Açores:1443 | RA Madeira:1427
+   REGION (7 valores): Centro (PT):2315 | Alentejo:1848 | Norte:1625 | Região Autónoma dos Açores:1443 | Região Autónoma da Madeira:1427 | Algarve:1282 | Lisboa:1022
+   NUTS2_AG (7 valores): Centro:1974 | Lx V Tejo:1772 | Norte:1625 | RA Açores:1443 | Alentejo:1439 | RA Madeira:1427 | Algarve:1282
+   BIRTHPLACE_COD (4 valores): Autóctone (PT):10151 | Outro país fora da UE:614 | Outro estado membro da UE:184 | Sem resposta:13
+   CITIZEN_COD (4 valores): Nacional (PT):10707 | Nacionalidade de outro país fora da UE:181 | Nacionalidade de outro estado membro da UE:71 | Sem resposta:3
+   BIRTHPLACEFATH_COD (4 valores): Autóctone (PT):10401 | Outro país fora da UE:414 | Outro estado membro da UE:102 | Sem resposta:45
+   BIRTHPLACEMOTH_COD (4 valores): Autóctone (PT):10382 | Outro país fora da UE:453 | Outro estado membro da UE:103 | Sem resposta:24
+   MARSTALEGAL (5 valores): Casado:5359 | Solteiro:2793 | Viúvo:1677 | Divorciado:1094 | Sem resposta:39
+   MAINSTAT (9 valores): Tem um emprego ou trabalho (inc. trabalhador familiar não remunerado e em estágio profissional):4850 | Reformado, com reforma antecipada ou cessou a atividade:3853 | Desempregado:748 | Ocupa-se de tarefas domésticas:591 | Aluno, estudante, ou em estágio curricular:530 | Incapacitado permanente para o trabalho:274 | Outra situação de inatividade:91 | Sem resposta:24 | Presta serviço cívico ou comunitário (obrigatório):1
+   JOBSTAT_COD (5 valores): Não aplicável:6112 | Trabalhador por conta de outrem com contrato sem termo:3441 | Trabalhador por conta própria:747 | Trabalhador por conta de outrem com trabalho temporário ou a termo:657 | Sem resposta:5
+   JOBISCO_COD (12 valores): Não aplicável:6112 | Trabalhadores dos serviços pessoais, de protecção e segurança e vendedores:1002 | Especialistas das actividades intelectuais e científicas:854 | Trabalhadores não qualificados:632 | Trabalhadores qualificados da indústria, construção e artífices:600 | Técnicos e profissões de nível intermédio:471 | Pessoal administrativo:400 | Operadores de instalações e máquinas e trabalhadores da montagem:315 | Representantes do poder legislativo e de órgãos executivos, dirigentes, directores e gestores executivos:294 | Agricultores e trabalhadores qualificados da agricultura, da pesca e da floresta:164 | Sem resposta:90 | Profissões das Forças Armadas:28
+   LOCNACE_COD (15 valores): Não aplicável:6112 | Indústria extrativa, transformadora, produção eletricidade, gás, distribuição água:628 | Comércio por grosso e a retalho; reparação de veículos automóveis e motociclos:610 | Educação:500 | Atividades de saúde humana e apoio social:489 | Alojamento, restauração e similares:433 | Atividades imobiliárias, de consultoria, científicas, administrativas e serviços de apoio:422 | Administração Pública e Defesa; Segurança Social Obrigatória:417 | Construção:338 | Atividades artísticas, Outras atividades de serviços, domésticas, organismos internacionais:285 | Agricultura, produção animal, caça, floresta e pesca:221 | Transportes e armazenagem:196
+   HHTYPE (7 valores): Casal sem filhos:3126 | Agregado unipessoal:3006 | Casal com pelo menos um filho < 25 anos:2396 | Outro tipo de agregado:757 | Casal com todos os filhos >= 25 anos:690 | Pai ou mãe com pelo menos um filho < 25 anos:591 | Pai ou mãe com todos os filhos >= 25 anos:396
+   IN5 (8 valores): Não aplicável:8810 | ADSE:1526 | Outro:205 | SAMS:176 | ADM:117 | SAD/GNR:71 | SAD/PSP:53 | Sem resposta:4
+   AC2 (4 valores): Não aplicável:10437 | Cuidados em hospital (com ou sem internamento):312 | Não foi necessária intervenção:112 | Intervenção médica ou de enfermeiro:101
+   IN16 (11 valores): nan:5602 | Vigilância / Rotina:1352 | Higienização:1255 | Tratamento de um dente:864 | Extração de um dente:578 | Fazer uma prótese dentária fixa ou removível:454 | Sentiu dores ou outra situação de urgência:392 | Ortodontia:292 | Outra razão:80 | Aplicação de selantes de fissura:76 | Sem resposta:17
+   IN17 (7 valores): Não aplicável:5403 | Porque não precisou:3123 | Porque é muito caro:1590 | Por outra razão:748 | Porque é difícil marcar uma consulta:41 | Porque não há dentista na localidade onde mora:32 | Sem resposta:25
+   IN62 (8 valores): Não aplicável:10852 | Problemas ósseos, articulares ou musculares:73 | Outros problemas de saúde:13 | Problemas respiratórios ou pulmonares:9 | Stress, depressão ou ansiedade:6 | Problemas de audição:5 | Problemas de pele:3 | Problemas de rins ou bexiga:1
+   IN21 (12 valores): Não aplicável:9643 | Pílula:833 | Preservativo masculino:174 | DIU (Dispositivo intrauterino):148 | Implante:72 | Laqueação de trompas ou Vasectomia:45 | Anel:22 | Coito interrompido:8 | Sem resposta:7 | Outro método:5 | Adesivo contracetivo:4 | Diafragma:1
+   IN22 (8 valores): Não aplicável:9624 | Não tem atividade sexual atualmente:464 | Outro motivo:430 | Está na menopausa:259 | Sem resposta:63 | Por razões de saúde:61 | Quer engravidar:55 | Está a amamentar:6
+   IN25 (44 valores): Não aplicável:9928 | 24.0:179 | 16.0:130 | 12.0:124 | 8.0:76 | 20.0:68 | 4.0:66 | 2.0:42 | Sem resposta:34 | 6.0:33 | 26.0:33 | 1.0:29
+   IN26 (29 valores): Não aplicável:9469 | 4.0:259 | 6.0:190 | 8.0:179 | Sem resposta:159 | 12.0:132 | 5.0:125 | 3.0:109 | 7.0:71 | 2.0:54 | 10.0:44 | 9.0:35
+   IN44 (9 valores): Não aplicável:9194 | Cigarros em maço:1498 | Cigarros enrolados à mão:136 | Tabaco aquecido:79 | Cigarrilhas:32 | Outro tipo:11 | Charutos:8 | Tabaco de cachimbo:3 | Sem resposta:1
+   IN49 (7 valores): Não aplicável:10288 | Em casa:229 | Em locais de lazer:220 | No local de trabalho:154 | Noutros locais:50 | No automóvel:18 | Sem resposta:3
+   IC2 (4 valores): Não aplicável:9777 | Familiar do respondente:1002 | Não familiar do respondente:179 | Sem resposta:4
+   IN14 (12 valores): Não aplicável:5730 | Doença, exceto doença profissional:2997 | Outro motivo:1512 | Sem resposta:312 | Doença profissional notificada por médico:115 | Acidente doméstico:103 | Acidente de trabalho, excluindo acidente de viação em trabalho:85 | Acidente de viação, excluindo acidente de trabalho:53 | Acidente em atividades de lazer:26 | Acidente de viação em trabalho:13 | Acidente de trajeto (casa/trabalho ou vice versa):12 | Acidente na escola:4
+
+==========================================================================================
+3. CASOS QUE PRECISAM DE REVISÃO MANUAL
+==========================================================================================
+   HHTYPE [nominal] - Sem escala conhecida -> nominal (confirmar que não tem ordem).
+      valores: Casal sem filhos:3126 | Agregado unipessoal:3006 | Casal com pelo menos um filho < 25 anos:2396 | Outro tipo de agregado:757 | Casal com todos os filhos >= 25 anos:690 | Pai ou mãe com pelo menos um filho < 25 anos:591 | Pai ou mãe com todos os filhos >= 25 anos:396
+   PL1 [binaria, Não=0 / Sim=1] - Binária com respostas especiais válidas -> flag própria.
+      valores: Sim:7036 | Não:3904 | Sem resposta:11 | Cego (não consegue ver de todo):11
+   PL3 [binaria, Não=0 / Sim=1] - Binária com respostas especiais válidas -> flag própria.
+      valores: Não:10578 | Sim:371 | Surdo (surdez profunda):7 | Sem resposta:6
+   HA1A [ordinal, dificuldade] - Especiais válidos -> flag própria + NaN na escala.
+      valores: Não aplicável:4877 | Nenhuma dificuldade:4802 | Não aplicável (nunca tentou ou não precisa de o fazer):726 | Alguma dificuldade:239 | Não consegue de todo:163 | Muita dificuldade:144 | Sem resposta:11
+   HA1B [ordinal, dificuldade] - Especiais válidos -> flag própria + NaN na escala.
+      valores: Nenhuma dificuldade:5635 | Não aplicável:4877 | Alguma dificuldade:151 | Não consegue de todo:107 | Muita dificuldade:102 | Não aplicável (nunca tentou ou não precisa de o fazer):85 | Sem resposta:5
+   HA1C [ordinal, dificuldade] - Especiais válidos -> flag própria + NaN na escala.
+      valores: Não aplicável:4877 | Nenhuma dificuldade:4764 | Alguma dificuldade:430 | Não consegue de todo:335 | Muita dificuldade:310 | Não aplicável (nunca tentou ou não precisa de o fazer):240 | Sem resposta:6
+   HA1D [ordinal, dificuldade] - Especiais válidos -> flag própria + NaN na escala.
+      valores: Nenhuma dificuldade:5442 | Não aplicável:4877 | Alguma dificuldade:207 | Não aplicável (nunca tentou ou não precisa de o fazer):195 | Muita dificuldade:118 | Não consegue de todo:112 | Sem resposta:11
+   HA1E [ordinal, dificuldade] - Especiais válidos -> flag própria + NaN na escala.
+      valores: Não aplicável:4877 | Nenhuma dificuldade:4698 | Não aplicável (nunca tentou ou não precisa de o fazer):500 | Alguma dificuldade:419 | Muita dificuldade:255 | Não consegue de todo:204 | Sem resposta:9
+   HA1F [ordinal, dificuldade] - Especiais válidos -> flag própria + NaN na escala.
+      valores: Não aplicável:4877 | Nenhuma dificuldade:3098 | Alguma dificuldade:972 | Muita dificuldade:736 | Não consegue de todo:632 | Não aplicável (nunca tentou ou não precisa de o fazer):629 | Sem resposta:18
+   HA1G [ordinal, dificuldade] - Especiais válidos -> flag própria + NaN na escala.
+      valores: Nenhuma dificuldade:5508 | Não aplicável:4877 | Alguma dificuldade:196 | Não consegue de todo:135 | Muita dificuldade:127 | Não aplicável (nunca tentou ou não precisa de o fazer):108 | Sem resposta:11
+   IN25 [nominal] - Sem escala conhecida -> nominal (confirmar que não tem ordem).
+      valores: Não aplicável:9928 | 24.0:179 | 16.0:130 | 12.0:124 | 8.0:76 | 20.0:68 | 4.0:66 | 2.0:42 | Sem resposta:34 | 6.0:33 | 26.0:33 | 1.0:29
+   IN26 [nominal] - Sem escala conhecida -> nominal (confirmar que não tem ordem).
+      valores: Não aplicável:9469 | 4.0:259 | 6.0:190 | 8.0:179 | Sem resposta:159 | 12.0:132 | 5.0:125 | 3.0:109 | 7.0:71 | 2.0:54 | 10.0:44 | 9.0:35
+   UN1A [binaria, Não=0 / Sim=1] - Binária com respostas especiais válidas -> flag própria.
+      valores: Não:6475 | Sim:2709 | Não houve necessidade:1713 | Sem resposta:65
+   UN1B [binaria, Não=0 / Sim=1] - Binária com respostas especiais válidas -> flag própria.
+      valores: Não:8712 | Não houve necessidade:1696 | Sim:506 | Sem resposta:48
+   UN2A [ordinal, necessidade] - Especiais válidos -> flag própria + NaN na escala.
+      valores: Precisou e satisfez essa necessidade:6128 | Não houve necessidade:3669 | Precisou e não satisfez essa necessidade:1076 | Sem resposta:89
+   UN2B [ordinal, necessidade] - Especiais válidos -> flag própria + NaN na escala.
+      valores: Não houve necessidade:4618 | Precisou e satisfez essa necessidade:4173 | Precisou e não satisfez essa necessidade:2076 | Sem resposta:95
+   UN2C [ordinal, necessidade] - Especiais válidos -> flag própria + NaN na escala.
+      valores: Precisou e satisfez essa necessidade:7176 | Não houve necessidade:3066 | Precisou e não satisfez essa necessidade:647 | Sem resposta:73
+   UN2D [ordinal, necessidade] - Especiais válidos -> flag própria + NaN na escala.
+      valores: Não houve necessidade:9832 | Precisou e satisfez essa necessidade:768 | Precisou e não satisfez essa necessidade:281 | Sem resposta:81
+   PE1 [ordinal, esforco_trabalho] - Especiais válidos -> flag própria + NaN na escala.
+      valores: Sentada ou em pé em atividades que envolvem um esforço físico ligeiro:5659 | Em movimento ou em tarefas que exigem um esforço físico moderado:3766 | Em trabalhos pesados ou fisicamente exigentes:745 | Não executa nenhuma das tarefas indicadas:698 | Sem resposta:94
+   SS2 [ordinal, preocupacao] - Especiais válidos -> flag própria + NaN na escala.
+      valores: Muita preocupação e interesse:6254 | Alguma preocupação e interesse:3370 | Não consegue avaliar:850 | Pouca preocupação e interesse:208 | Sem resposta:169 | Nenhuma preocupação e interesse:111
+   IN11 [binaria, Não=0 / Sim=1] - Binária com respostas especiais válidas -> flag própria.
+      valores: Não aplicável:10565 | Não:279 | Sim:90 | Desloca-se em cadeira de rodas:19 | Sem resposta:9
+
+==========================================================================================
+4. TRATAMENTO PROPOSTO PARA 'NÃO APLICÁVEL'
+==========================================================================================
+
+[0 (zero estrutural)] (12):
+   AM3, AM5, PE3, PE5, PE7, DH2, DH4, SK2, AL2, AL3, AL4, AL5
+
+[NaN + flag de filtro do bloco] (81):
+   PARTNERS, IN1, IN2, IN3, IN4, FT_PT, IN7a, IN7b, IN7c, IN7d, IN7e, IN7f
+   IN7g, IN7h, AC_IN1, AC_IN2, AW1, AW2_COD, PL2, PL4, PL5, PC1A, PC1B, PC1C
+   PC1D, PC1E, PC2, PC3, IN15, HA1A, HA1B, HA1C, HA1D, HA1E, HA1F, HA1G
+   HA2, HA3, IN60, PA7_NAC, PA8_NAC, NT1, NT2, IN20, IN23, IN24, NT3, IN27
+   IN28, IN30, IN31, IN32, IN33, IN34, IN35, IN36, IN37, IN38, IN39, IN40
+   IN41, IN42, SK3, IN45, IN461, IN462, IN463, IN464, IN465, IN466, IN467, IN47
+   AL6, IC3, IN10, IN11, IN12, IN55, IN56, IN57, IN59
+
+[categoria própria] (15):
+   JOBSTAT_COD, JOBISCO_COD, LOCNACE_COD, IN5, AC2, IN17, IN62, IN21, IN22, IN25, IN26, IN44
+   IN49, IC2, IN14
+
+==========================================================================================
+5. GRUPOS DE FILTRO ('NÃO APLICÁVEL' COM PADRÃO IDÊNTICO)
+==========================================================================================
+
+Grupo 1: 4877 linhas em 'Não aplicável'  |  13 coluna(s): PC1A, PC1B, PC1C, PC1D, PC1E, IN15, HA1A, HA1B, HA1C, HA1D, HA1E, HA1F, HA1G
+   idade nas linhas NA: classes 0-8  |  nas restantes: 9-15  |  % mulheres nas NA: 55%
+   explicado por AGE_RANGE ∈ {0, 1, 2, 3, 4, 5, 6, 7, ... (+1)}  <-- FILTRO POR IDADE (estrutural)
+
+Grupo 2: 60 linhas em 'Não aplicável'  |  13 coluna(s): IN30, IN31, IN32, IN33, IN34, IN35, IN36, IN37, IN38, IN39, IN40, IN41, IN42
+   idade nas linhas NA: classes 1-15  |  nas restantes: 0-15  |  % mulheres nas NA: 50%
+   explicado por IN29 ∈ {0.0, Sem resposta}
+
+Grupo 3: 8599 linhas em 'Não aplicável'  |  8 coluna(s): IN45, IN461, IN462, IN463, IN464, IN465, IN466, IN467
+   idade nas linhas NA: classes 0-15  |  nas restantes: 0-15  |  % mulheres nas NA: 64%
+   explicado por IN43 ∈ {Fuma diariamente, Fuma ocasionalmente, Não fuma, Sem resposta}
+
+Grupo 4: 9480 linhas em 'Não aplicável'  |  7 coluna(s): IN7b, IN7c, IN7d, IN7e, IN7f, IN7g, IN7h
+   idade nas linhas NA: classes 0-15  |  nas restantes: 0-15  |  % mulheres nas NA: 57%
+   explicado por IN7a ∈ {Não aplicável, Sim}
+
+Grupo 5: 6112 linhas em 'Não aplicável'  |  6 coluna(s): FT_PT, JOBSTAT_COD, JOBISCO_COD, LOCNACE_COD, AW1, IN60
+   idade nas linhas NA: classes 0-15  |  nas restantes: 0-15  |  % mulheres nas NA: 61%
+   explicado por MAINSTAT ∈ {Aluno, estudante, ou em estágio curricular, Desempregado, Incapacitado permanente para o trabalho, Ocupa-se de tarefas domésticas, Outra situação de inatividade, Presta serviço cívico ou comunitário (obrigatório), Reformado, com reforma antecipada ou cessou a atividade, Sem resposta}
+
+Grupo 6: 8162 linhas em 'Não aplicável'  |  4 coluna(s): NT1, NT2, IN23, IN28
+   idade nas linhas NA: classes 0-15  |  nas restantes: 0-9  |  % mulheres nas NA: 42%
+   sem coluna-pai exata (filtro composto ou com exceções)
+
+Grupo 7: 10049 linhas em 'Não aplicável'  |  2 coluna(s): PC2, PC3
+   idade nas linhas NA: classes 0-15  |  nas restantes: 9-15  |  % mulheres nas NA: 56%
+   sem coluna-pai exata (filtro composto ou com exceções)
+
+Grupo 8: 9777 linhas em 'Não aplicável'  |  2 coluna(s): IC2, IC3
+   idade nas linhas NA: classes 0-15  |  nas restantes: 0-15  |  % mulheres nas NA: 56%
+   explicado por IC1 ∈ {Não, Sem resposta}
+
+Grupo 9: 9486 linhas em 'Não aplicável'  |  2 coluna(s): NT3, IN27
+   idade nas linhas NA: classes 0-15  |  nas restantes: 0-9  |  % mulheres nas NA: 50%
+   explicado por IN24 ∈ {Gravidez sem termo (n.a.), Não aplicável, Sem resposta}
+
+Grupo 10: 8308 linhas em 'Não aplicável'  |  2 coluna(s): HA2, HA3
+   idade nas linhas NA: classes 0-15  |  nas restantes: 9-15  |  % mulheres nas NA: 52%
+   sem coluna-pai exata (filtro composto ou com exceções)
+
+Grupo 11: 6810 linhas em 'Não aplicável'  |  2 coluna(s): AL2, AL4
+   idade nas linhas NA: classes 0-15  |  nas restantes: 0-15  |  % mulheres nas NA: 72%
+   explicado por AL1 ∈ {2 a 3 dias por mês, Menos de uma vez por mês, Nunca consumiu, ou só ocasionalmente para provar, Não consumiu nos últimos 12 meses, por ter deixado de consumir álcool, Sem resposta, Uma vez por mês}
+
+Grupo 12: 4708 linhas em 'Não aplicável'  |  2 coluna(s): PA7_NAC, PA8_NAC
+   idade nas linhas NA: classes 0-15  |  nas restantes: 0-15  |  % mulheres nas NA: 0%
+   explicado por SEX ∈ {Homem}
+
+Grupo 13: 7 linhas em 'Não aplicável'  |  2 coluna(s): PL4, PL5
+   idade nas linhas NA: classes 9-15  |  nas restantes: 0-15  |  % mulheres nas NA: 29%
+   explicado por PL3 ∈ {Surdo (surdez profunda)}
+
+Grupo 14: 10955 linhas em 'Não aplicável'  |  1 coluna(s): IN13
+   idade nas linhas NA: classes 0-15  |  nas restantes: 10-15  |  % mulheres nas NA: 57%
+   explicado por IN12 ∈ {Não, Não aplicável, Sem resposta}
+
+Grupo 15: 10852 linhas em 'Não aplicável'  |  1 coluna(s): IN62
+   idade nas linhas NA: classes 0-15  |  nas restantes: 2-15  |  % mulheres nas NA: 57%
+   explicado por IN61 ∈ {Não, Sem resposta}
+
+Grupo 16: 10674 linhas em 'Não aplicável'  |  1 coluna(s): IN12
+   idade nas linhas NA: classes 0-15  |  nas restantes: 2-15  |  % mulheres nas NA: 57%
+   explicado por IN11 ∈ {Desloca-se em cadeira de rodas, Não aplicável, Sim}
+
+Grupo 17: 10650 linhas em 'Não aplicável'  |  1 coluna(s): AC_IN2
+   idade nas linhas NA: classes 0-15  |  nas restantes: 0-15  |  % mulheres nas NA: 57%
+   explicado por AC_IN1 ∈ {Não, Não aplicável}
+   explicado por AC2 ∈ {Intervenção médica ou de enfermeiro, Não aplicável, Não foi necessária intervenção}
+
+Grupo 18: 10565 linhas em 'Não aplicável'  |  1 coluna(s): IN11
+   idade nas linhas NA: classes 0-15  |  nas restantes: 2-15  |  % mulheres nas NA: 57%
+   explicado por IN10 ∈ {Não, Não aplicável}
+
+Grupo 19: 10549 linhas em 'Não aplicável'  |  1 coluna(s): AC_IN1
+   idade nas linhas NA: classes 0-15  |  nas restantes: 0-15  |  % mulheres nas NA: 57%
+   explicado por AC2 ∈ {Não aplicável, Não foi necessária intervenção}
+
+Grupo 20: 10437 linhas em 'Não aplicável'  |  1 coluna(s): AC2
+   idade nas linhas NA: classes 0-15  |  nas restantes: 0-15  |  % mulheres nas NA: 57%
+   sem coluna-pai exata (filtro composto ou com exceções)
+
+Grupo 21: 10343 linhas em 'Não aplicável'  |  1 coluna(s): PE5
+   idade nas linhas NA: classes 0-15  |  nas restantes: 0-15  |  % mulheres nas NA: 59%
+   explicado por PE4 ∈ {0.0, Sem resposta}
+
+Grupo 22: 10288 linhas em 'Não aplicável'  |  1 coluna(s): IN49
+   idade nas linhas NA: classes 0-15  |  nas restantes: 0-15  |  % mulheres nas NA: 58%
+   sem coluna-pai exata (filtro composto ou com exceções)
+
+Grupo 23: 10207 linhas em 'Não aplicável'  |  1 coluna(s): IN4
+   idade nas linhas NA: classes 0-15  |  nas restantes: 0-15  |  % mulheres nas NA: 57%
+   sem coluna-pai exata (filtro composto ou com exceções)
+
+Grupo 24: 9957 linhas em 'Não aplicável'  |  1 coluna(s): IN59
+   idade nas linhas NA: classes 0-15  |  nas restantes: 0-15  |  % mulheres nas NA: 57%
+   sem coluna-pai exata (filtro composto ou com exceções)
+
+Grupo 25: 9928 linhas em 'Não aplicável'  |  1 coluna(s): IN25
+   idade nas linhas NA: classes 0-15  |  nas restantes: 0-9  |  % mulheres nas NA: 53%
+   explicado por NT3 ∈ {Não, Não aplicável, Sem resposta}
+
+Grupo 26: 9776 linhas em 'Não aplicável'  |  1 coluna(s): IN56
+   idade nas linhas NA: classes 0-15  |  nas restantes: 0-15  |  % mulheres nas NA: 57%
+   sem coluna-pai exata (filtro composto ou com exceções)
+
+Grupo 27: 9643 linhas em 'Não aplicável'  |  1 coluna(s): IN21
+   idade nas linhas NA: classes 0-15  |  nas restantes: 0-9  |  % mulheres nas NA: 51%
+   explicado por IN20 ∈ {Não aplicável, Não utiliza, Sem resposta}
+
+Grupo 28: 9624 linhas em 'Não aplicável'  |  1 coluna(s): IN22
+   idade nas linhas NA: classes 0-15  |  nas restantes: 0-9  |  % mulheres nas NA: 51%
+   explicado por IN20 ∈ {Não aplicável, Sem resposta, Utiliza}
+
+Grupo 29: 9619 linhas em 'Não aplicável'  |  1 coluna(s): AW2_COD
+   idade nas linhas NA: classes 0-15  |  nas restantes: 1-13  |  % mulheres nas NA: 57%
+   explicado por AW1 ∈ {Não, Não aplicável, Sem resposta}
+
+Grupo 30: 9592 linhas em 'Não aplicável'  |  1 coluna(s): IN3
+   idade nas linhas NA: classes 0-15  |  nas restantes: 0-15  |  % mulheres nas NA: 58%
+   sem coluna-pai exata (filtro composto ou com exceções)
+
+Grupo 31: 9495 linhas em 'Não aplicável'  |  1 coluna(s): IN2
+   idade nas linhas NA: classes 0-15  |  nas restantes: 0-15  |  % mulheres nas NA: 58%
+   explicado por IN1 ∈ {Não aplicável, Sem resposta, Sim}
+
+Grupo 32: 9469 linhas em 'Não aplicável'  |  1 coluna(s): IN26
+   idade nas linhas NA: classes 0-15  |  nas restantes: 0-9  |  % mulheres nas NA: 50%
+   sem coluna-pai exata (filtro composto ou com exceções)
+
+Grupo 33: 9439 linhas em 'Não aplicável'  |  1 coluna(s): IN24
+   idade nas linhas NA: classes 0-15  |  nas restantes: 0-9  |  % mulheres nas NA: 50%
+   explicado por IN23 ∈ {Não, Não aplicável, Sem resposta}
+
+Grupo 34: 9430 linhas em 'Não aplicável'  |  1 coluna(s): SK2
+   idade nas linhas NA: classes 0-15  |  nas restantes: 0-15  |  % mulheres nas NA: 60%
+   explicado por SK3 ∈ {Não, Sem resposta, Sim}
+   explicado por IN43 ∈ {Fuma ocasionalmente, Já fumou, mas atualmente não fuma, Não fuma, Sem resposta}
+
+Grupo 35: 9194 linhas em 'Não aplicável'  |  1 coluna(s): IN44
+   idade nas linhas NA: classes 0-15  |  nas restantes: 0-15  |  % mulheres nas NA: 61%
+   explicado por IN43 ∈ {Já fumou, mas atualmente não fuma, Não fuma, Sem resposta}
+
+Grupo 36: 8810 linhas em 'Não aplicável'  |  1 coluna(s): IN5
+   idade nas linhas NA: classes 0-15  |  nas restantes: 0-15  |  % mulheres nas NA: 56%
+   sem coluna-pai exata (filtro composto ou com exceções)
+
+Grupo 37: 8737 linhas em 'Não aplicável'  |  1 coluna(s): IN55
+   idade nas linhas NA: classes 0-15  |  nas restantes: 0-15  |  % mulheres nas NA: 57%
+   sem coluna-pai exata (filtro composto ou com exceções)
+
+Grupo 38: 8718 linhas em 'Não aplicável'  |  1 coluna(s): IN7a
+   idade nas linhas NA: classes 0-15  |  nas restantes: 0-15  |  % mulheres nas NA: 58%
+   explicado por IN6 ∈ {Não, Sem resposta}
+
+Grupo 39: 8617 linhas em 'Não aplicável'  |  1 coluna(s): IN10
+   idade nas linhas NA: classes 0-15  |  nas restantes: 0-15  |  % mulheres nas NA: 54%
+   sem coluna-pai exata (filtro composto ou com exceções)
+
+Grupo 40: 8211 linhas em 'Não aplicável'  |  1 coluna(s): IN20
+   idade nas linhas NA: classes 0-15  |  nas restantes: 0-9  |  % mulheres nas NA: 43%
+   explicado por NT1 ∈ {Não aplicável, Sim}
+
+Grupo 41: 7960 linhas em 'Não aplicável'  |  1 coluna(s): PE7
+   idade nas linhas NA: classes 0-15  |  nas restantes: 0-15  |  % mulheres nas NA: 59%
+   explicado por PE6 ∈ {0.0, Sem resposta}
+
+Grupo 42: 7626 linhas em 'Não aplicável'  |  1 coluna(s): AL3
+   idade nas linhas NA: classes 0-15  |  nas restantes: 0-15  |  % mulheres nas NA: 69%
+   explicado por AL2 ∈ {Em nenhum dos dias, Não aplicável, Sem resposta}
+
+Grupo 43: 7553 linhas em 'Não aplicável'  |  1 coluna(s): IN47
+   idade nas linhas NA: classes 0-15  |  nas restantes: 0-15  |  % mulheres nas NA: 68%
+   sem coluna-pai exata (filtro composto ou com exceções)
+
+Grupo 44: 6920 linhas em 'Não aplicável'  |  1 coluna(s): DH4
+   idade nas linhas NA: classes 0-15  |  nas restantes: 0-15  |  % mulheres nas NA: 54%
+   explicado por DH3 ∈ {1 a 3 vezes por semana, 4 a 6 vezes por semana, Menos de uma vez por semana, Nunca, Sem resposta}
+
+Grupo 45: 6917 linhas em 'Não aplicável'  |  1 coluna(s): AL5
+   idade nas linhas NA: classes 0-15  |  nas restantes: 0-15  |  % mulheres nas NA: 72%
+   explicado por AL4 ∈ {Em nenhum dos dias, Não aplicável, Sem resposta}
+
+Grupo 46: 6204 linhas em 'Não aplicável'  |  1 coluna(s): IN57
+   idade nas linhas NA: classes 0-15  |  nas restantes: 0-15  |  % mulheres nas NA: 55%
+   sem coluna-pai exata (filtro composto ou com exceções)
+
+Grupo 47: 5730 linhas em 'Não aplicável'  |  1 coluna(s): IN14
+   idade nas linhas NA: classes 0-15  |  nas restantes: 0-15  |  % mulheres nas NA: 54%
+   sem coluna-pai exata (filtro composto ou com exceções)
+
+Grupo 48: 5637 linhas em 'Não aplicável'  |  1 coluna(s): AM5
+   idade nas linhas NA: classes 0-15  |  nas restantes: 0-15  |  % mulheres nas NA: 53%
+   explicado por AM4 ∈ {Há 12 meses ou mais, Nunca, Sem resposta}
+
+Grupo 49: 5602 linhas em 'Não aplicável'  |  1 coluna(s): IN16
+   idade nas linhas NA: classes 0-15  |  nas restantes: 0-15  |  % mulheres nas NA: 55%
+   explicado por AM1 ∈ {Há 12 meses ou mais, Nunca, Sem resposta}
+
+Grupo 50: 5403 linhas em 'Não aplicável'  |  1 coluna(s): IN17
+   idade nas linhas NA: classes 0-15  |  nas restantes: 0-15  |  % mulheres nas NA: 59%
+   explicado por AM1 ∈ {6 a menos de 12 meses, Há menos de 6 meses, Sem resposta}
+
+Grupo 51: 4060 linhas em 'Não aplicável'  |  1 coluna(s): AL6
+   idade nas linhas NA: classes 0-15  |  nas restantes: 0-15  |  % mulheres nas NA: 76%
+   explicado por AL1 ∈ {Nunca consumiu, ou só ocasionalmente para provar, Não consumiu nos últimos 12 meses, por ter deixado de consumir álcool, Sem resposta}
+
+Grupo 52: 3919 linhas em 'Não aplicável'  |  1 coluna(s): PE3
+   idade nas linhas NA: classes 0-15  |  nas restantes: 0-15  |  % mulheres nas NA: 58%
+   explicado por PE2 ∈ {0.0, Sem resposta}
+
+Grupo 53: 3619 linhas em 'Não aplicável'  |  1 coluna(s): DH2
+   idade nas linhas NA: classes 0-15  |  nas restantes: 0-15  |  % mulheres nas NA: 53%
+   explicado por DH1 ∈ {1 a 3 vezes por semana, 4 a 6 vezes por semana, Menos de uma vez por semana, Nunca, Sem resposta}
+
+Grupo 54: 3006 linhas em 'Não aplicável'  |  1 coluna(s): PARTNERS
+   idade nas linhas NA: classes 0-15  |  nas restantes: 0-15  |  % mulheres nas NA: 64%
+   explicado por HHNBPERS_COD ∈ {1.0}
+   explicado por HHTYPE ∈ {Agregado unipessoal}
+
+Grupo 55: 2682 linhas em 'Não aplicável'  |  1 coluna(s): AM3
+   idade nas linhas NA: classes 0-15  |  nas restantes: 0-15  |  % mulheres nas NA: 48%
+   explicado por AM2 ∈ {Há 12 meses ou mais, Nunca, Sem resposta}
+
+Grupo 56: 1532 linhas em 'Não aplicável'  |  1 coluna(s): SK3
+   idade nas linhas NA: classes 0-15  |  nas restantes: 0-15  |  % mulheres nas NA: 37%
+   explicado por IN43 ∈ {Fuma diariamente}
+   explicado por SK2 ∈ {0.0, 1.0, 10.0, 11.0, 12.0, 13.0, 14.0, 15.0, ... (+28)}
+
+Grupo 57: 806 linhas em 'Não aplicável'  |  1 coluna(s): IN1
+   idade nas linhas NA: classes 0-15  |  nas restantes: 0-15  |  % mulheres nas NA: 57%
+   sem coluna-pai exata (filtro composto ou com exceções)
+
+Grupo 58: 11 linhas em 'Não aplicável'  |  1 coluna(s): PL2
+   idade nas linhas NA: classes 2-15  |  nas restantes: 0-15  |  % mulheres nas NA: 45%
+   explicado por PL1 ∈ {Cego (não consegue ver de todo)}
+
+==========================================================================================
+6. VALORES PRESENTES NO TESTE E AUSENTES NO TREINO
+==========================================================================================
+Colunas só no treino: ['AGE_RANGE']
+Colunas só no teste: []
+   IN2: ['51.0', '52.0', '60.0']
+   IN3: ['59.0', '60.0', '68.0', '70.0', '73.0', '75.0']
+   IN4: ['61.0', '89.0']
+   HH_INACT: ['6.0']
+   HO34_COD: ['33.0']
+   IN62: ['Problemas do aparelho digestivo (estômago, fígado, pâncreas ou intestino)']
+   IN21: ['Abstinência periódica: calendário ou temperatura basal']
+   IN24: ['1981.0']
+   IN25: ['34.0', '41.0']
+   BM1: ['137.0', '199.0']
+   BM2: ['148.0', '35.0']
+   PE7: ['0055', '0259', '0302', '0310', '0359', '0505', '0515', '0525', '0540', '0550', '0602', '0725', '1040']
+   PE9: ['0034', '0038', '0112', '0211', '0225', '0336', '0359', '0450', '0621', '1115', '1212', '1301', '1410', '1430', '2201']
+   DH2: ['14.0']
+   IN45: ['80.0']
+   IN47: ['55.0', '58.0', '67.0', '70.0']
+   IN55: ['164.0', '195.0', '209.0', '42.0', '420.0', '450.0', '46.0', '56.0', '580.0', '650.0', '79.0', '900.0', '98.0']
+   IN56: ['134.0', '156.0', '185.0', '29.0', '38.0', '39.0', '42.0', '46.0', '460.0', '79.0']
+   IN57: ['127.0', '132.0', '142.0', '162.0', '187.0', '202.0', '207.0', '209.0', '240.0', '450.0', '83.0', '87.0', '900.0']
+   IN59: ['268.0', '280.0', '310.0', '42.0', '452.0', '47.0', '550.0', '600.0', '95.0']

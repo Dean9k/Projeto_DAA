@@ -1,0 +1,200 @@
+coluna,familia,tipo_candidato,valores,n_nan
+IN1,F01,binária (candidata),Sim:8678 | Não:1467 | Não aplicável:806 | Sem resposta:11,0
+IN6,F01,binária (candidata),Não:8645 | Sim:2244 | Sem resposta:73,0
+IN7a,F01,binária (candidata),Não aplicável:8718 | Não:1292 | Sim:762 | Sem resposta:190,0
+IN7b,F01,binária (candidata),Não aplicável:9480 | Não:904 | Sim:372 | Sem resposta:206,0
+IN7c,F01,binária (candidata),Não aplicável:9480 | Sim:1253 | Não:118 | Sem resposta:111,0
+IN7d,F01,binária (candidata),Não aplicável:9480 | Sim:1084 | Não:231 | Sem resposta:167,0
+IN7e,F01,binária (candidata),Não aplicável:9480 | Sim:948 | Não:313 | Sem resposta:221,0
+IN7f,F01,binária (candidata),Não aplicável:9480 | Sim:824 | Não:380 | Sem resposta:278,0
+IN7g,F01,binária (candidata),Não aplicável:9480 | Sim:764 | Não:538 | Sem resposta:180,0
+IN7h,F01,binária (candidata),Não aplicável:9480 | Não:744 | Sem resposta:389 | Sim:349,0
+HS2,F01,binária (candidata),Sim:6245 | Não:4655 | Sem resposta:62,0
+CD1A,F01,binária (candidata),Não:10164 | Sim:736 | Sem resposta:62,0
+CD1B,F01,binária (candidata),Não:10166 | Sim:718 | Sem resposta:78,0
+CD1C,F01,binária (candidata),Não:10706 | Sim:195 | Sem resposta:61,0
+CD1D,F01,binária (candidata),Não:10243 | Sim:624 | Sem resposta:95,0
+CD1E,F01,binária (candidata),Não:7101 | Sim:3765 | Sem resposta:96,0
+CD1F,F01,binária (candidata),Não:10639 | Sim:260 | Sem resposta:63,0
+CD1G,F01,binária (candidata),Não:7494 | Sim:3367 | Sem resposta:101,0
+CD1H,F01,binária (candidata),Não:6240 | Sim:4640 | Sem resposta:82,0
+CD1I,F01,binária (candidata),Não:7364 | Sim:3521 | Sem resposta:77,0
+CD1J,F01,binária (candidata),Não:9401 | Sim:1478 | Sem resposta:83,0
+CD1K,F01,binária (candidata),Não:8649 | Sim:2224 | Sem resposta:89,0
+CD1L,F01,binária (candidata),Não:10823 | Sem resposta:76 | Sim:63,0
+CD1M,F01,binária (candidata),Não:9874 | Sim:1014 | Sem resposta:74,0
+CD1N,F01,binária (candidata),Não:10242 | Sim:637 | Sem resposta:83,0
+CD1O,F01,binária (candidata),Não:9239 | Sim:1607 | Sem resposta:116,0
+CD1P,F01,binária (candidata),Não:7556 | Sim:3230 | Sem resposta:176,0
+AC1A,F01,binária (candidata),Não:10856 | Sim:86 | Sem resposta:20,0
+AC1B,F01,binária (candidata),Não:10599 | Sim:341 | Sem resposta:22,0
+AC1C,F01,binária (candidata),Não:10722 | Sim:217 | Sem resposta:23,0
+AC_IN1,F01,binária (candidata),Não aplicável:10549 | Sim:312 | Não:101,0
+AC_IN2,F01,binária (candidata),Não aplicável:10650 | Não:207 | Sim:105,0
+AW1,F01,binária (candidata),Não aplicável:6112 | Não:3484 | Sim:1343 | Sem resposta:23,0
+PC2,F01,binária (candidata),Não aplicável:10049 | Não:462 | Sim:450 | Sem resposta:1,0
+PC3,F01,binária (candidata),Não aplicável:10049 | Não:587 | Sim:317 | Sem resposta:9,0
+HA2,F01,binária (candidata),Não aplicável:8308 | Sim:1473 | Não:1173 | Sem resposta:8,0
+HA3,F01,binária (candidata),Não aplicável:8308 | Não:1895 | Sim:741 | Sem resposta:18,0
+AM6A,F01,binária (candidata),Não:9330 | Sim:1592 | Sem resposta:40,0
+AM6B,F01,binária (candidata),Não:10144 | Sim:778 | Sem resposta:40,0
+AM7,F01,binária (candidata),Não:10538 | Sim:396 | Sem resposta:28,0
+IN60,F01,binária (candidata),Não aplicável:6112 | Sim:2842 | Não:1980 | Sem resposta:28,0
+IN61,F01,binária (candidata),Não:10808 | Sim:110 | Sem resposta:44,0
+MD1,F01,binária (candidata),Sim:6932 | Não:4008 | Sem resposta:22,0
+MD2,F01,binária (candidata),Não:8486 | Sim:2449 | Sem resposta:27,0
+IN63,F01,binária (candidata),Não:7125 | Sim:3802 | Sem resposta:35,0
+IN64,F01,binária (candidata),Não:9565 | Sim:1375 | Sem resposta:22,0
+IN65,F01,binária (candidata),Não:7896 | Sim:3036 | Sem resposta:30,0
+IN66,F01,binária (candidata),Não:9518 | Sim:1410 | Sem resposta:34,0
+NT1,F01,binária (candidata),Não aplicável:8162 | Não:2739 | Sim:49 | Sem resposta:12,0
+NT2,F01,binária (candidata),Não aplicável:8162 | Não:2717 | Sim:76 | Sem resposta:7,0
+IN23,F01,binária (candidata),Não aplicável:8162 | Sim:1523 | Não:1257 | Sem resposta:20,0
+NT3,F01,binária (candidata),Não aplicável:9486 | Sim:1034 | Não:440 | Sem resposta:2,0
+IN28,F01,binária (candidata),Não aplicável:8162 | Não:2274 | Sim:490 | Sem resposta:36,0
+IN30,F01,binária (candidata),Sim:8708 | Não:2139 | Não aplicável:60 | Sem resposta:55,0
+IN31,F01,binária (candidata),Sim:7029 | Não:3821 | Não aplicável:60 | Sem resposta:52,0
+IN32,F01,binária (candidata),Sim:9764 | Não:1086 | Não aplicável:60 | Sem resposta:52,0
+IN33,F01,binária (candidata),Sim:8166 | Não:2680 | Não aplicável:60 | Sem resposta:56,0
+IN34,F01,binária (candidata),Não:5641 | Sim:5203 | Não aplicável:60 | Sem resposta:58,0
+IN35,F01,binária (candidata),Sim:9311 | Não:1534 | Não aplicável:60 | Sem resposta:57,0
+IN36,F01,binária (candidata),Não:7453 | Sim:3390 | Não aplicável:60 | Sem resposta:59,0
+IN37,F01,binária (candidata),Não:6794 | Sim:4042 | Sem resposta:66 | Não aplicável:60,0
+IN38,F01,binária (candidata),Não:8186 | Sim:2654 | Sem resposta:62 | Não aplicável:60,0
+IN39,F01,binária (candidata),Não:9454 | Sim:1388 | Sem resposta:60 | Não aplicável:60,0
+IN40,F01,binária (candidata),Sim:5765 | Não:4973 | Sem resposta:164 | Não aplicável:60,0
+IN41,F01,binária (candidata),Não:10475 | Sim:415 | Não aplicável:60 | Sem resposta:12,0
+IN42,F01,binária (candidata),Não:10415 | Sim:473 | Não aplicável:60 | Sem resposta:14,0
+SK3,F01,binária (candidata),Não:6900 | Sim:2481 | Não aplicável:1532 | Sem resposta:49,0
+IN461,F01,binária (candidata),Não aplicável:8599 | Não:2239 | Sim:78 | Sem resposta:46,0
+IN462,F01,binária (candidata),Não aplicável:8599 | Não:2307 | Sem resposta:46 | Sim:10,0
+IN463,F01,binária (candidata),Não aplicável:8599 | Não:2276 | Sem resposta:47 | Sim:40,0
+IN464,F01,binária (candidata),Não aplicável:8599 | Não:2279 | Sem resposta:46 | Sim:38,0
+IN465,F01,binária (candidata),Não aplicável:8599 | Não:2282 | Sem resposta:46 | Sim:35,0
+IN466,F01,binária (candidata),Não aplicável:8599 | Sim:2075 | Não:240 | Sem resposta:48,0
+IN467,F01,binária (candidata),Não aplicável:8599 | Não:2247 | Sim:67 | Sem resposta:49,0
+IC1,F01,binária (candidata),Não:9693 | Sim:1185 | Sem resposta:84,0
+IN10,F01,binária (candidata),Não aplicável:8617 | Não:1948 | Sim:389 | Sem resposta:8,0
+IN12,F01,binária (candidata),Não aplicável:10674 | Não:277 | Sim:7 | Sem resposta:4,0
+IN67,F01,binária (candidata),Sim:6795 | Não:3718 | Sem resposta:449,0
+SEX,F02,binária (candidata),Mulher:6254 | Homem:4708,0
+PARTNERS,F03,binária (candidata),Com relação de conjugalidade legal ou de facto:5741 | Não aplicável:3006 | Sem relação de conjugalidade:2187 | Sem resposta:28,0
+FT_PT,F04,binária (candidata),Não aplicável:6112 | Tempo completo:4555 | Tempo parcial:285 | Sem resposta:10,0
+IN20,F05,binária (candidata),Não aplicável:8211 | Não utiliza:1338 | Utiliza:1319 | Sem resposta:94,0
+IC2,F06,binária (candidata),Não aplicável:9777 | Familiar do respondente:1002 | Não familiar do respondente:179 | Sem resposta:4,0
+PL2,F07,a rever (ordinal ou nominal?),Nenhuma dificuldade:8107 | Alguma dificuldade:2275 | Muita dificuldade:529 | Sem resposta:26 | Não consegue de todo:14 | Não aplicável:11,0
+PL4,F07,a rever (ordinal ou nominal?),Nenhuma dificuldade:9748 | Alguma dificuldade:908 | Muita dificuldade:262 | Sem resposta:27 | Não consegue de todo:10 | Não aplicável:7,0
+PL5,F07,a rever (ordinal ou nominal?),Nenhuma dificuldade:8141 | Alguma dificuldade:1963 | Muita dificuldade:695 | Não consegue de todo:95 | Sem resposta:61 | Não aplicável:7,0
+IN8,F07,a rever (ordinal ou nominal?),Nenhuma dificuldade:10713 | Alguma dificuldade:188 | Muita dificuldade:44 | Sem resposta:13 | Não consegue de todo:4,0
+PL6,F07,a rever (ordinal ou nominal?),Nenhuma dificuldade:9136 | Alguma dificuldade:875 | Muita dificuldade:667 | Não consegue de todo:267 | Sem resposta:17,0
+IN9,F07,a rever (ordinal ou nominal?),Nenhuma dificuldade:9564 | Alguma dificuldade:730 | Muita dificuldade:487 | Não consegue de todo:168 | Sem resposta:13,0
+PL7,F07,a rever (ordinal ou nominal?),Nenhuma dificuldade:8910 | Alguma dificuldade:1089 | Muita dificuldade:681 | Não consegue de todo:260 | Sem resposta:22,0
+PL8,F07,a rever (ordinal ou nominal?),Nenhuma dificuldade:8410 | Alguma dificuldade:2038 | Muita dificuldade:456 | Sem resposta:42 | Não consegue de todo:16,0
+PL9_tot,F07,a rever (ordinal ou nominal?),Nenhuma dificuldade:8522 | Alguma dificuldade:1361 | Muita dificuldade:671 | Não consegue de todo:387 | Sem resposta:21,0
+PC1A,F07,a rever (ordinal ou nominal?),Nenhuma dificuldade:5970 | Não aplicável:4877 | Alguma dificuldade:69 | Muita dificuldade:32 | Não consegue de todo:9 | Sem resposta:5,0
+PC1B,F07,a rever (ordinal ou nominal?),Nenhuma dificuldade:5448 | Não aplicável:4877 | Alguma dificuldade:428 | Muita dificuldade:161 | Não consegue de todo:41 | Sem resposta:7,0
+PC1C,F07,a rever (ordinal ou nominal?),Nenhuma dificuldade:5501 | Não aplicável:4877 | Alguma dificuldade:377 | Muita dificuldade:152 | Não consegue de todo:49 | Sem resposta:6,0
+PC1D,F07,a rever (ordinal ou nominal?),Nenhuma dificuldade:5810 | Não aplicável:4877 | Alguma dificuldade:152 | Muita dificuldade:79 | Não consegue de todo:38 | Sem resposta:6,0
+PC1E,F07,a rever (ordinal ou nominal?),Nenhuma dificuldade:5500 | Não aplicável:4877 | Alguma dificuldade:305 | Muita dificuldade:156 | Não consegue de todo:116 | Sem resposta:8,0
+IN15,F07,a rever (ordinal ou nominal?),Nenhuma dificuldade:5970 | Não aplicável:4877 | Alguma dificuldade:64 | Muita dificuldade:25 | Não consegue de todo:21 | Sem resposta:5,0
+MH1A,F08,a rever (ordinal ou nominal?),Nunca:7360 | Vários dias:2505 | Quase todos os dias:559 | Mais do que metade dos dias:402 | Sem resposta:136,0
+MH1B,F08,a rever (ordinal ou nominal?),Nunca:7249 | Vários dias:2609 | Quase todos os dias:550 | Mais do que metade dos dias:389 | Sem resposta:165,0
+MH1C,F08,a rever (ordinal ou nominal?),Nunca:5992 | Vários dias:3133 | Quase todos os dias:1127 | Mais do que metade dos dias:619 | Sem resposta:91,0
+MH1D,F08,a rever (ordinal ou nominal?),Nunca:5414 | Vários dias:3948 | Quase todos os dias:861 | Mais do que metade dos dias:623 | Sem resposta:116,0
+MH1E,F08,a rever (ordinal ou nominal?),Nunca:8801 | Vários dias:1560 | Quase todos os dias:267 | Mais do que metade dos dias:245 | Sem resposta:89,0
+MH1F,F08,a rever (ordinal ou nominal?),Nunca:8471 | Vários dias:1757 | Quase todos os dias:332 | Mais do que metade dos dias:240 | Sem resposta:162,0
+MH1G,F08,a rever (ordinal ou nominal?),Nunca:8915 | Vários dias:1474 | Quase todos os dias:275 | Mais do que metade dos dias:202 | Sem resposta:96,0
+MH1H,F08,a rever (ordinal ou nominal?),Nunca:9615 | Vários dias:931 | Quase todos os dias:168 | Mais do que metade dos dias:130 | Sem resposta:118,0
+DH1,F09,a rever (ordinal ou nominal?),Uma vez ou mais por dia:7343 | 4 a 6 vezes por semana:1518 | 1 a 3 vezes por semana:1227 | Menos de uma vez por semana:527 | Nunca:287 | Sem resposta:60,0
+DH3,F09,a rever (ordinal ou nominal?),Uma vez ou mais por dia:4042 | 4 a 6 vezes por semana:3029 | 1 a 3 vezes por semana:2837 | Menos de uma vez por semana:756 | Nunca:227 | Sem resposta:71,0
+DH5,F09,a rever (ordinal ou nominal?),Nunca:5470 | Menos de uma vez por semana:2976 | 1 a 3 vezes por semana:1437 | Uma vez ou mais por dia:490 | 4 a 6 vezes por semana:463 | Sem resposta:126,0
+DH6,F09,a rever (ordinal ou nominal?),Nunca:5138 | Menos de uma vez por semana:2736 | 1 a 3 vezes por semana:1434 | Uma vez ou mais por dia:923 | 4 a 6 vezes por semana:645 | Sem resposta:86,0
+IN68,F09,a rever (ordinal ou nominal?),4 a 6 vezes por semana:3713 | 1 a 3 vezes por semana:3480 | Uma vez ou mais por dia:2296 | Menos de uma vez por semana:1024 | Nunca:351 | Sem resposta:98,0
+IN69,F09,a rever (ordinal ou nominal?),1 a 3 vezes por semana:5526 | 4 a 6 vezes por semana:3397 | Uma vez ou mais por dia:991 | Menos de uma vez por semana:818 | Nunca:145 | Sem resposta:85,0
+IN70,F09,a rever (ordinal ou nominal?),1 a 3 vezes por semana:6375 | 4 a 6 vezes por semana:1910 | Menos de uma vez por semana:1846 | Uma vez ou mais por dia:576 | Nunca:166 | Sem resposta:89,0
+IN71,F09,a rever (ordinal ou nominal?),Uma vez ou mais por dia:7139 | 4 a 6 vezes por semana:1513 | 1 a 3 vezes por semana:1249 | Menos de uma vez por semana:500 | Nunca:480 | Sem resposta:81,0
+HA1A,F10,a rever (ordinal ou nominal?),Não aplicável:4877 | Nenhuma dificuldade:4802 | Não aplicável (nunca tentou ou não precisa de o fazer):726 | Alguma dificuldade:239 | Não consegue de todo:163 | Muita dificuldade:144 | Sem resposta:11,0
+HA1B,F10,a rever (ordinal ou nominal?),Nenhuma dificuldade:5635 | Não aplicável:4877 | Alguma dificuldade:151 | Não consegue de todo:107 | Muita dificuldade:102 | Não aplicável (nunca tentou ou não precisa de o fazer):85 | Sem resposta:5,0
+HA1C,F10,a rever (ordinal ou nominal?),Não aplicável:4877 | Nenhuma dificuldade:4764 | Alguma dificuldade:430 | Não consegue de todo:335 | Muita dificuldade:310 | Não aplicável (nunca tentou ou não precisa de o fazer):240 | Sem resposta:6,0
+HA1D,F10,a rever (ordinal ou nominal?),Nenhuma dificuldade:5442 | Não aplicável:4877 | Alguma dificuldade:207 | Não aplicável (nunca tentou ou não precisa de o fazer):195 | Muita dificuldade:118 | Não consegue de todo:112 | Sem resposta:11,0
+HA1E,F10,a rever (ordinal ou nominal?),Não aplicável:4877 | Nenhuma dificuldade:4698 | Não aplicável (nunca tentou ou não precisa de o fazer):500 | Alguma dificuldade:419 | Muita dificuldade:255 | Não consegue de todo:204 | Sem resposta:9,0
+HA1F,F10,a rever (ordinal ou nominal?),Não aplicável:4877 | Nenhuma dificuldade:3098 | Alguma dificuldade:972 | Muita dificuldade:736 | Não consegue de todo:632 | Não aplicável (nunca tentou ou não precisa de o fazer):629 | Sem resposta:18,0
+HA1G,F10,a rever (ordinal ou nominal?),Nenhuma dificuldade:5508 | Não aplicável:4877 | Alguma dificuldade:196 | Não consegue de todo:135 | Muita dificuldade:127 | Não aplicável (nunca tentou ou não precisa de o fazer):108 | Sem resposta:11,0
+IN50,F11,a rever (ordinal ou nominal?),De acordo:3532 | Mais ou menos de acordo:3135 | Nem de acordo nem em desacordo:1322 | Em desacordo:996 | Mais ou menos em desacordo:763 | Totalmente de acordo:589 | Totalmente em desacordo:323 | Sem resposta:302,0
+IN51,F11,a rever (ordinal ou nominal?),Mais ou menos de acordo:3495 | De acordo:2743 | Em desacordo:1355 | Nem de acordo nem em desacordo:1273 | Mais ou menos em desacordo:973 | Totalmente de acordo:451 | Totalmente em desacordo:447 | Sem resposta:225,0
+IN52,F11,a rever (ordinal ou nominal?),De acordo:4274 | Mais ou menos de acordo:2880 | Em desacordo:877 | Nem de acordo nem em desacordo:846 | Totalmente de acordo:808 | Mais ou menos em desacordo:712 | Totalmente em desacordo:348 | Sem resposta:217,0
+IN53,F11,a rever (ordinal ou nominal?),De acordo:4307 | Mais ou menos de acordo:2965 | Totalmente de acordo:910 | Em desacordo:847 | Nem de acordo nem em desacordo:841 | Mais ou menos em desacordo:633 | Sem resposta:250 | Totalmente em desacordo:209,0
+IN54,F11,a rever (ordinal ou nominal?),De acordo:2860 | Mais ou menos de acordo:2197 | Em desacordo:1930 | Mais ou menos em desacordo:1205 | Nem de acordo nem em desacordo:854 | Totalmente de acordo:852 | Totalmente em desacordo:709 | Sem resposta:355,0
+UN2A,F12,a rever (ordinal ou nominal?),Precisou e satisfez essa necessidade:6128 | Não houve necessidade:3669 | Precisou e não satisfez essa necessidade:1076 | Sem resposta:89,0
+UN2B,F12,a rever (ordinal ou nominal?),Não houve necessidade:4618 | Precisou e satisfez essa necessidade:4173 | Precisou e não satisfez essa necessidade:2076 | Sem resposta:95,0
+UN2C,F12,a rever (ordinal ou nominal?),Precisou e satisfez essa necessidade:7176 | Não houve necessidade:3066 | Precisou e não satisfez essa necessidade:647 | Sem resposta:73,0
+UN2D,F12,a rever (ordinal ou nominal?),Não houve necessidade:9832 | Precisou e satisfez essa necessidade:768 | Precisou e não satisfez essa necessidade:281 | Sem resposta:81,0
+BIRTHPLACE_COD,F13,a rever (ordinal ou nominal?),Autóctone (PT):10151 | Outro país fora da UE:614 | Outro estado membro da UE:184 | Sem resposta:13,0
+BIRTHPLACEFATH_COD,F13,a rever (ordinal ou nominal?),Autóctone (PT):10401 | Outro país fora da UE:414 | Outro estado membro da UE:102 | Sem resposta:45,0
+BIRTHPLACEMOTH_COD,F13,a rever (ordinal ou nominal?),Autóctone (PT):10382 | Outro país fora da UE:453 | Outro estado membro da UE:103 | Sem resposta:24,0
+PA2,F14,a rever (ordinal ou nominal?),Nos últimos 12 meses:8614 | Entre 1 ano e menos de 3 anos:1661 | Nunca:278 | Entre 3 anos e menos de 5 anos:191 | Sem resposta:115 | 5 anos ou mais:103,0
+PA3,F14,a rever (ordinal ou nominal?),Nos últimos 12 meses:7729 | Entre 1 ano e menos de 3 anos:2001 | Nunca:671 | Entre 3 anos e menos de 5 anos:243 | Sem resposta:176 | 5 anos ou mais:142,0
+PA4,F14,a rever (ordinal ou nominal?),Nos últimos 12 meses:7634 | Entre 1 ano e menos de 3 anos:1928 | Nunca:801 | Entre 3 anos e menos de 5 anos:229 | Sem resposta:214 | 5 anos ou mais:156,0
+AM2,F15,a rever (ordinal ou nominal?),Há menos de 12 meses:8280 | Há 12 meses ou mais:2520 | Nunca:134 | Sem resposta:28,0
+AM4,F15,a rever (ordinal ou nominal?),Há menos de 12 meses:5325 | Há 12 meses ou mais:4663 | Nunca:912 | Sem resposta:62,0
+UN1A,F16,a rever (ordinal ou nominal?),Não:6475 | Sim:2709 | Não houve necessidade:1713 | Sem resposta:65,0
+UN1B,F16,a rever (ordinal ou nominal?),Não:8712 | Não houve necessidade:1696 | Sim:506 | Sem resposta:48,0
+HS1,F17,a rever (ordinal ou nominal?),Razoável:4396 | Bom:3712 | Mau:1293 | Muito bom:1145 | Muito mau:396 | Sem resposta:20,0
+CD2,F17,a rever (ordinal ou nominal?),Razoável:4095 | Bom:3786 | Mau:1599 | Muito bom:921 | Muito mau:526 | Sem resposta:35,0
+PE3,F18,a rever (ordinal ou nominal?),Não aplicável:3919 | 10 a 29 minutos:3877 | 30 a 59 minutos:1832 | 1 hora a menos de 2 horas:771 | 3 horas ou mais:337 | 2 horas a menos de 3 horas:198 | Sem resposta:28,0
+PE5,F18,a rever (ordinal ou nominal?),Não aplicável:10343 | 10 a 29 minutos:271 | 30 a 59 minutos:176 | 1 hora a menos de 2 horas:79 | Sem resposta:40 | 2 horas a menos de 3 horas:38 | 3 horas ou mais:15,0
+PA7_NAC,F19,a rever (ordinal ou nominal?),Não aplicável:4708 | Nos últimos 12 meses:1605 | Nunca:1552 | Entre 1 ano e menos de 2 anos:1326 | 5 anos ou mais:676 | Entre 2 anos e menos de 3 anos:618 | Entre 3 anos e menos de 5 anos:400 | Sem resposta:77,0
+PA8_NAC,F19,a rever (ordinal ou nominal?),Não aplicável:4708 | Nunca:2019 | Nos últimos 12 meses:1196 | Entre 1 ano e menos de 2 anos:1028 | 5 anos ou mais:897 | Entre 2 anos e menos de 3 anos:533 | Entre 3 anos e menos de 5 anos:364 | Sem resposta:217,0
+AL3,F20,a rever (ordinal ou nominal?),Não aplicável:7626 | 1 bebida por dia:1564 | 2 bebidas por dia:1010 | 3 bebidas por dia:315 | 4 a 5 bebidas por dia:285 | 6 a 9 bebidas por dia:94 | 16 ou mais bebidas por dia:22 | Sem resposta:19 | 10 a 15 bebidas por dia:17 | 0 bebidas por dia:10,0
+AL5,F20,a rever (ordinal ou nominal?),Não aplicável:6917 | 1 bebida por dia:1637 | 2 bebidas por dia:1208 | 3 bebidas por dia:484 | 4 a 5 bebidas por dia:429 | 6 a 9 bebidas por dia:167 | 10 a 15 bebidas por dia:39 | 16 ou mais bebidas por dia:39 | Sem resposta:25 | 0 bebidas por dia:17,0
+AL1,F21,a rever (ordinal ou nominal?),"Nunca consumiu, ou só ocasionalmente para provar:3072 | Todos os dias ou quase todos os dias:2077 | 1 a 2 dias por semana:1287 | Menos de uma vez por mês:1245 | Não consumiu nos últimos 12 meses, por ter deixado de consumir álcool:889 | 2 a 3 dias por mês:811 | Uma vez por mês:694 | 3 a 4 dias por semana:491 | 5 a 6 dias por semana:297 | Sem resposta:99",0
+AL6,F21,a rever (ordinal ou nominal?),"Não aplicável:4060 | Não consumiu nos últimos 12 meses, por ter deixado de consumir álcool:2116 | Nunca consumiu, ou só ocasionalmente para provar:1761 | Menos de uma vez por mês:1432 | Uma vez por mês:667 | 2 a 3 dias por mês:387 | 1 a 2 dias por semana:222 | Sem resposta:116 | Todos os dias ou quase todos os dias:108 | 3 a 4 dias por semana:66 | 5 a 6 dias por semana:27",0
+NUTS1,F22,a rever (ordinal ou nominal?),Continente:8092 | RA Açores:1443 | RA Madeira:1427,0
+DEG_URB,F23,a rever (ordinal ou nominal?),Áreas mediamente povoadas:4200 | Áreas pouco povoadas:3587 | Áreas densamente povoadas:3175,0
+CITIZEN_COD,F24,a rever (ordinal ou nominal?),Nacional (PT):10707 | Nacionalidade de outro país fora da UE:181 | Nacionalidade de outro estado membro da UE:71 | Sem resposta:3,0
+JOBSTAT_COD,F25,a rever (ordinal ou nominal?),Não aplicável:6112 | Trabalhador por conta de outrem com contrato sem termo:3441 | Trabalhador por conta própria:747 | Trabalhador por conta de outrem com trabalho temporário ou a termo:657 | Sem resposta:5,0
+HS3,F26,a rever (ordinal ou nominal?),Nada limitado:7501 | Limitado mas não severamente:2555 | Severamente limitado:818 | Sem resposta:88,0
+AC2,F27,a rever (ordinal ou nominal?),Não aplicável:10437 | Cuidados em hospital (com ou sem internamento):312 | Não foi necessária intervenção:112 | Intervenção médica ou de enfermeiro:101,0
+PL1,F28,a rever (ordinal ou nominal?),Sim:7036 | Não:3904 | Sem resposta:11 | Cego (não consegue ver de todo):11,0
+PL3,F29,a rever (ordinal ou nominal?),Não:10578 | Sim:371 | Surdo (surdez profunda):7 | Sem resposta:6,0
+IC3,F30,a rever (ordinal ou nominal?),Não aplicável:9777 | Menos de 10 horas:682 | 20 horas ou mais:315 | Entre 10 horas e menos de 20 horas:182 | Sem resposta:6,0
+IN11,F31,a rever (ordinal ou nominal?),Não aplicável:10565 | Não:279 | Sim:90 | Desloca-se em cadeira de rodas:19 | Sem resposta:9,0
+IN13,F32,a rever (ordinal ou nominal?),"Não aplicável:10955 | Só com ajuda:3 | Sozinho, sem dificuldade:2 | Sozinho, mas com dificuldade:2",0
+MARSTALEGAL,F33,a rever (ordinal ou nominal?),Casado:5359 | Solteiro:2793 | Viúvo:1677 | Divorciado:1094 | Sem resposta:39,0
+AM1,F34,a rever (ordinal ou nominal?),Há 12 meses ou mais:5344 | Há menos de 6 meses:3367 | 6 a menos de 12 meses:1993 | Nunca:215 | Sem resposta:43,0
+IN19,F35,a rever (ordinal ou nominal?),Há menos de 10 anos:7371 | Entre 10 anos e menos de 20 anos:1897 | NR:725 | 20 anos ou mais:644 | Nunca:325,0
+PE1,F36,a rever (ordinal ou nominal?),Sentada ou em pé em atividades que envolvem um esforço físico ligeiro:5659 | Em movimento ou em tarefas que exigem um esforço físico moderado:3766 | Em trabalhos pesados ou fisicamente exigentes:745 | Não executa nenhuma das tarefas indicadas:698 | Sem resposta:94,0
+IN43,F37,a rever (ordinal ou nominal?),"Não fuma:6790 | Já fumou, mas atualmente não fuma:2363 | Fuma diariamente:1532 | Fuma ocasionalmente:236 | Sem resposta:41",0
+SK6,F38,a rever (ordinal ou nominal?),"Nunca:10554 | Não, mas já utilizou:229 | Sim, diariamente:74 | Sim, ocasionalmente:62 | Sem resposta:43",0
+AL4,F39,a rever (ordinal ou nominal?),Não aplicável:6810 | 3 dias:2320 | 1 dia:891 | 2 dias:834 | Em nenhum dos dias:95 | Sem resposta:12,0
+SS1,F40,a rever (ordinal ou nominal?),1 ou 2:4626 | 3 a 5:4080 | 6 ou mais:1707 | Nenhuma:342 | Sem resposta:207,0
+HHINCOME,F41,a rever (ordinal ou nominal?),2º quintil:2712 | 3º quintil:2207 | 1º quintil:2132 | 5º quintil:1978 | 4º quintil:1933,0
+AW2_COD,F42,a rever (ordinal ou nominal?),Não aplicável:9619 | 1-7:710 | 31-180:190 | 15-30:174 | 8-14:110 | Sem resposta:93 | >= 181:66,0
+PN2,F43,a rever (ordinal ou nominal?),Nada:5875 | Um pouco:2243 | De forma moderada:1355 | Bastante:1153 | De forma extrema:277 | Sem resposta:59,0
+IN17,F44,a rever (ordinal ou nominal?),Não aplicável:5403 | Porque não precisou:3123 | Porque é muito caro:1590 | Por outra razão:748 | Porque é difícil marcar uma consulta:41 | Porque não há dentista na localidade onde mora:32 | Sem resposta:25,0
+PA5,F45,a rever (ordinal ou nominal?),Nunca:6447 | Nos últimos 12 meses:1617 | Entre 1 ano e menos de 2 anos:1084 | 3 anos ou mais:885 | Entre 2 anos e menos de 3 anos:589 | NR:340,0
+PA6,F46,a rever (ordinal ou nominal?),Nunca:7636 | Entre 1 ano e menos de 5 anos:1624 | Nos últimos 12 meses:686 | Entre 5 anos e menos de 10 anos:583 | 10 anos ou mais:271 | Sem resposta:162,0
+SK5,F47,a rever (ordinal ou nominal?),"Nunca ou quase nunca:8427 | Menos de uma vez por semana:1055 | Pelo menos uma vez por semana (mas não diariamente):748 | Diariamente, 1 hora ou mais por dia:360 | Diariamente, menos de 1 hora por dia:310 | NR:62",0
+IN49,F48,a rever (ordinal ou nominal?),Não aplicável:10288 | Em casa:229 | Em locais de lazer:220 | No local de trabalho:154 | Noutros locais:50 | No automóvel:18 | Sem resposta:3,0
+AL2,F49,a rever (ordinal ou nominal?),Não aplicável:6810 | 4 dias:2207 | Em nenhum dos dias:807 | 1 dia:481 | 2 dias:395 | 3 dias:253 | Sem resposta:9,0
+SS2,F50,a rever (ordinal ou nominal?),Muita preocupação e interesse:6254 | Alguma preocupação e interesse:3370 | Não consegue avaliar:850 | Pouca preocupação e interesse:208 | Sem resposta:169 | Nenhuma preocupação e interesse:111,0
+SS3,F51,a rever (ordinal ou nominal?),Fácil:3561 | Possível:3147 | Difícil:1540 | Muito fácil:1329 | Muito difícil:965 | Sem resposta:420,0
+IN5,F52,a rever (ordinal ou nominal?),Não aplicável:8810 | ADSE:1526 | Outro:205 | SAMS:176 | ADM:117 | SAD/GNR:71 | SAD/PSP:53 | Sem resposta:4,0
+PN1,F53,a rever (ordinal ou nominal?),Nenhuma:4099 | Moderada:1971 | Ligeira:1798 | Intensa:1295 | Muito ligeira:1294 | Muito intensa:447 | Sem resposta:58,0
+IN22,F54,a rever (ordinal ou nominal?),Não aplicável:9624 | Não tem atividade sexual atualmente:464 | Outro motivo:430 | Está na menopausa:259 | Sem resposta:63 | Por razões de saúde:61 | Quer engravidar:55 | Está a amamentar:6,0
+IN27,F55,a rever (ordinal ou nominal?),Não aplicável:9486 | Não fumou:1305 | Diariamente:115 | Ocasionalmente (alguns dias por semana):37 | Ocasionalmente (alguns dias por mês):12 | Sem resposta:3 | Ocasionalmente (uma vez por mês):2 | Ocasionalmente (menos de uma vez por mês):2,0
+REGION,F56,a rever (ordinal ou nominal?),Centro (PT):2315 | Alentejo:1848 | Norte:1625 | Região Autónoma dos Açores:1443 | Região Autónoma da Madeira:1427 | Algarve:1282 | Lisboa:1022,0
+NUTS2_AG,F57,a rever (ordinal ou nominal?),Centro:1974 | Lx V Tejo:1772 | Norte:1625 | RA Açores:1443 | Alentejo:1439 | RA Madeira:1427 | Algarve:1282,0
+HHTYPE,F58,a rever (ordinal ou nominal?),Casal sem filhos:3126 | Agregado unipessoal:3006 | Casal com pelo menos um filho < 25 anos:2396 | Outro tipo de agregado:757 | Casal com todos os filhos >= 25 anos:690 | Pai ou mãe com pelo menos um filho < 25 anos:591 | Pai ou mãe com todos os filhos >= 25 anos:396,0
+IN18,F59,a rever (ordinal ou nominal?),"Todos os dias, de manhã e antes de se deitar:4780 | Todos os dias, de manhã, após o almoço e antes de se deitar:2801 | Todos os dias, apenas antes de se deitar:1102 | Todos os dias, apenas de manhã:1063 | Nunca:551 | Algumas vezes por semana:515 | Menos de uma vez por semana:102 | Sem resposta:48",0
+IN62,F60,a rever (ordinal ou nominal?),"Não aplicável:10852 | Problemas ósseos, articulares ou musculares:73 | Outros problemas de saúde:13 | Problemas respiratórios ou pulmonares:9 | Stress, depressão ou ansiedade:6 | Problemas de audição:5 | Problemas de pele:3 | Problemas de rins ou bexiga:1",0
+IN44,F61,a rever (ordinal ou nominal?),Não aplicável:9194 | Cigarros em maço:1498 | Cigarros enrolados à mão:136 | Tabaco aquecido:79 | Cigarrilhas:32 | Outro tipo:11 | Charutos:8 | Tabaco de cachimbo:3 | Sem resposta:1,0
+MAINSTAT,F62,a rever (ordinal ou nominal?),"Tem um emprego ou trabalho (inc. trabalhador familiar não remunerado e em estágio profissional):4850 | Reformado, com reforma antecipada ou cessou a atividade:3853 | Desempregado:748 | Ocupa-se de tarefas domésticas:591 | Aluno, estudante, ou em estágio curricular:530 | Incapacitado permanente para o trabalho:274 | Outra situação de inatividade:91 | Sem resposta:24 | Presta serviço cívico ou comunitário (obrigatório):1",0
+HATLEVEL,F63,a rever (ordinal ou nominal?),Básico 1º e 2º ciclo:4310 | Básico 3º ciclo:1830 | Secundário:1789 | Licenciatura pré-bolonha ou mestrado 2º ciclo:1148 | Nenhum nível completado:1129 | Bacharelato ou licenciatura 1º ciclo:516 | Pós secundário:127 | Doutoramento:57 | C.T.Superior Profissional:56,0
+IN16,F64,a rever (ordinal ou nominal?),Vigilância / Rotina:1352 | Higienização:1255 | Tratamento de um dente:864 | Extração de um dente:578 | Fazer uma prótese dentária fixa ou removível:454 | Sentiu dores ou outra situação de urgência:392 | Ortodontia:292 | Outra razão:80 | Aplicação de selantes de fissura:76 | Sem resposta:17,5602
+JOBISCO_COD,F65,a rever (ordinal ou nominal?),"Não aplicável:6112 | Trabalhadores dos serviços pessoais, de protecção e segurança e vendedores:1002 | Especialistas das actividades intelectuais e científicas:854 | Trabalhadores não qualificados:632 | Trabalhadores qualificados da indústria, construção e artífices:600 | Técnicos e profissões de nível intermédio:471 | Pessoal administrativo:400 | Operadores de instalações e máquinas e trabalhadores da montagem:315 | Representantes do poder legislativo e de órgãos executivos, dirigentes, directores e gestores executivos:294 | Agricultores e trabalhadores qualificados da agricultura, da pesca e da floresta:164 | Sem resposta:90 | Profissões das Forças Armadas:28",0
+IN21,F66,a rever (ordinal ou nominal?),Não aplicável:9643 | Pílula:833 | Preservativo masculino:174 | DIU (Dispositivo intrauterino):148 | Implante:72 | Laqueação de trompas ou Vasectomia:45 | Anel:22 | Coito interrompido:8 | Sem resposta:7 | Outro método:5 | Adesivo contracetivo:4 | Diafragma:1,0
+IN14,F67,a rever (ordinal ou nominal?),"Não aplicável:5730 | Doença, exceto doença profissional:2997 | Outro motivo:1512 | Sem resposta:312 | Doença profissional notificada por médico:115 | Acidente doméstico:103 | Acidente de trabalho, excluindo acidente de viação em trabalho:85 | Acidente de viação, excluindo acidente de trabalho:53 | Acidente em atividades de lazer:26 | Acidente de viação em trabalho:13 | Acidente de trajeto (casa/trabalho ou vice versa):12 | Acidente na escola:4",0
+LOCNACE_COD,F68,a rever (ordinal ou nominal?),"Não aplicável:6112 | Indústria extrativa, transformadora, produção eletricidade, gás, distribuição água:628 | Comércio por grosso e a retalho; reparação de veículos automóveis e motociclos:610 | Educação:500 | Atividades de saúde humana e apoio social:489 | Alojamento, restauração e similares:433 | Atividades imobiliárias, de consultoria, científicas, administrativas e serviços de apoio:422 | Administração Pública e Defesa; Segurança Social Obrigatória:417 | Construção:338 | Atividades artísticas, Outras atividades de serviços, domésticas, organismos internacionais:285 | Agricultura, produção animal, caça, floresta e pesca:221 | Transportes e armazenagem:196 | Sem resposta:155 | Atividades financeiras e de seguros:85 | Atividades de informação e de comunicação:71",0
+PA1,F69,a rever (ordinal ou nominal?),Nunca:6215 | Há mais de 1 ano:2203 | 201910:1192 | 201911:476 | 201811:361 | 201810:151 | Sem resposta:110 | 201909:66 | 2018:51 | 201812:50 | 201901:31 | 201912:25 | 201902:8 | 201904:7 | 201908:6 | 201905:4 | 201906:3 | 201903:2 | 201907:1,0
+COUNTRY,F70,constante,PT:10962,0

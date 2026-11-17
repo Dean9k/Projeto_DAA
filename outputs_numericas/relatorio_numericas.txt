@@ -1,0 +1,157 @@
+Treino: (10962, 237)  |  Teste: (3655, 236)
+
+Colunas já numéricas no ficheiro (não precisam de conversão) (8): PID, HHID, PROXY, REFYEAR, REFMONTH, AGE_RANGE, HH_ACT, HH_INACT
+Colunas de texto: 229  |  das quais contêm pelo menos um número: 31
+
+==========================================================================================
+1. TODOS OS VALORES DE TEXTO ENCONTRADOS NAS COLUNAS COM NÚMEROS
+   (em quantas colunas aparece cada um e quantas vezes no total)
+==========================================================================================
+   'Sem resposta': 29 coluna(s), 4057 ocorrências  ->  IN29, HO12_COD, PE9, PE2, HO34_COD, PE6, PE4, PE8, BM1, BM2, AM3, DH2, ... (+17)
+   'Não aplicável': 18 coluna(s), 145204 ocorrências  ->  AM3, DH2, AM5, IN57, DH4, IN47, PE7, IN45, IN55, SK2, IN24, IN2, ... (+6)
+   'Nunca': 1 coluna(s), 6215 ocorrências  ->  PA1
+   'Há mais de 1 ano': 1 coluna(s), 2203 ocorrências  ->  PA1
+   '>= 25': 1 coluna(s), 93 ocorrências  ->  HO12_COD
+   '>=3': 1 coluna(s), 88 ocorrências  ->  HHNBPERS_0_13_COD
+   'Gravidez sem termo (n.a.)': 1 coluna(s), 42 ocorrências  ->  IN24
+   '>=7': 1 coluna(s), 40 ocorrências  ->  HHNBPERS_COD
+   '53 ou mais': 1 coluna(s), 15 ocorrências  ->  IN25
+   '>= 60': 1 coluna(s), 11 ocorrências  ->  HO34_COD
+   '33 ou mais': 1 coluna(s), 5 ocorrências  ->  IN26
+
+==========================================================================================
+2. DETALHE POR COLUNA (ordenado pela % de valores que são números)
+==========================================================================================
+
+HHNBPERS_COD: 99.6% números (10922) | texto: 40 | NaN: 0
+   números entre 1 e 6 (6 valores distintos)
+   textos (1): >=7:40
+
+IN29: 99.5% números (10906) | texto: 56 | NaN: 0
+   números entre 0 e 3 (4 valores distintos)
+   textos (1): Sem resposta:56
+
+HHNBPERS_0_13_COD: 99.2% números (10874) | texto: 88 | NaN: 0
+   números entre 0 e 2 (3 valores distintos)
+   textos (1): >=3:88
+
+HO12_COD: 99.0% números (10854) | texto: 108 | NaN: 0
+   números entre 0 e 24 (25 valores distintos)
+   textos (2): >= 25:93 | Sem resposta:15
+
+PE9: 98.8% números (10826) | texto: 136 | NaN: 0
+   números entre 0 e 2400 (164 valores distintos)
+   textos (1): Sem resposta:136
+
+PE2: 98.7% números (10820) | texto: 142 | NaN: 0
+   números entre 0 e 7 (8 valores distintos)
+   textos (1): Sem resposta:142
+
+HO34_COD: 98.4% números (10792) | texto: 170 | NaN: 0
+   números entre 0 e 55 (39 valores distintos)
+   textos (2): Sem resposta:159 | >= 60:11
+
+PE6: 98.4% números (10787) | texto: 175 | NaN: 0
+   números entre 0 e 7 (8 valores distintos)
+   textos (1): Sem resposta:175
+
+PE4: 98.1% números (10753) | texto: 209 | NaN: 0
+   números entre 0 e 7 (8 valores distintos)
+   textos (1): Sem resposta:209
+
+PE8: 98.0% números (10748) | texto: 214 | NaN: 0
+   números entre 0 e 7 (8 valores distintos)
+   textos (1): Sem resposta:214
+
+BM1: 98.0% números (10747) | texto: 215 | NaN: 0
+   números entre 130 e 205 (65 valores distintos)
+   textos (1): Sem resposta:215
+
+BM2: 97.3% números (10664) | texto: 298 | NaN: 0
+   números entre 32 e 150 (101 valores distintos)
+   textos (1): Sem resposta:298
+
+AM3: 74.5% números (8168) | texto: 2794 | NaN: 0
+   números entre 0 e 12 (13 valores distintos)
+   textos (2): Não aplicável:2682 | Sem resposta:112
+
+DH2: 66.3% números (7272) | texto: 3690 | NaN: 0
+   números entre 1 e 20 (15 valores distintos)
+   textos (2): Não aplicável:3619 | Sem resposta:71
+
+AM5: 47.9% números (5255) | texto: 5707 | NaN: 0
+   números entre 0 e 20 (15 valores distintos)
+   textos (2): Não aplicável:5637 | Sem resposta:70
+
+IN57: 38.5% números (4216) | texto: 6746 | NaN: 0
+   números entre 1 e 1580 (142 valores distintos)
+   textos (2): Não aplicável:6204 | Sem resposta:542
+
+DH4: 36.1% números (3956) | texto: 7006 | NaN: 0
+   números entre 1 e 20 (14 valores distintos)
+   textos (2): Não aplicável:6920 | Sem resposta:86
+
+IN47: 29.9% números (3273) | texto: 7689 | NaN: 0
+   números entre 6 e 78 (50 valores distintos)
+   textos (2): Não aplicável:7553 | Sem resposta:136
+
+PE7: 26.2% números (2873) | texto: 8089 | NaN: 0
+   números entre 10 e 3000 (100 valores distintos)
+   textos (2): Não aplicável:7960 | Sem resposta:129
+
+PA1: 22.2% números (2434) | texto: 8528 | NaN: 0
+   números entre 2018 e 201912 (16 valores distintos)
+   textos (3): Nunca:6215 | Há mais de 1 ano:2203 | Sem resposta:110
+
+IN45: 20.4% números (2232) | texto: 8730 | NaN: 0
+   números entre 9 e 88 (71 valores distintos)
+   textos (2): Não aplicável:8599 | Sem resposta:131
+
+IN55: 17.6% números (1928) | texto: 9034 | NaN: 0
+   números entre 2 e 7000 (133 valores distintos)
+   textos (2): Não aplicável:8737 | Sem resposta:297
+
+SK2: 13.8% números (1514) | texto: 9448 | NaN: 0
+   números entre 0 e 60 (35 valores distintos)
+   textos (2): Não aplicável:9430 | Sem resposta:18
+
+IN24: 13.5% números (1476) | texto: 9486 | NaN: 0
+   números entre 1969 e 2019 (41 valores distintos)
+   textos (3): Não aplicável:9439 | Gravidez sem termo (n.a.):42 | Sem resposta:5
+
+IN2: 13.1% números (1433) | texto: 9529 | NaN: 0
+   números entre 1 e 61 (54 valores distintos)
+   textos (2): Não aplicável:9495 | Sem resposta:34
+
+IN26: 12.1% números (1329) | texto: 9633 | NaN: 0
+   números entre 0 e 32 (26 valores distintos)
+   textos (3): Não aplicável:9469 | Sem resposta:159 | 33 ou mais:5
+
+IN3: 11.6% números (1273) | texto: 9689 | NaN: 0
+   números entre 1 e 74 (63 valores distintos)
+   textos (2): Não aplicável:9592 | Sem resposta:97
+
+IN25: 9.0% números (985) | texto: 9977 | NaN: 0
+   números entre 0 e 52 (41 valores distintos)
+   textos (3): Não aplicável:9928 | Sem resposta:34 | 53 ou mais:15
+
+IN56: 8.7% números (949) | texto: 10013 | NaN: 0
+   números entre 1 e 1500 (118 valores distintos)
+   textos (2): Não aplicável:9776 | Sem resposta:237
+
+IN59: 7.7% números (844) | texto: 10118 | NaN: 0
+   números entre 1 e 8000 (60 valores distintos)
+   textos (2): Não aplicável:9957 | Sem resposta:161
+
+IN4: 6.8% números (746) | texto: 10216 | NaN: 0
+   números entre 1 e 80 (68 valores distintos)
+   textos (2): Não aplicável:10207 | Sem resposta:9
+
+==========================================================================================
+3. COMPARAÇÃO COM O TESTE
+==========================================================================================
+Com números só no treino: nenhuma
+Com números só no teste: nenhuma
+Nenhum valor de texto novo no teste.
+
+Tabela guardada em outputs_numericas\colunas_numericas.csv. Nenhum dataset foi alterado.

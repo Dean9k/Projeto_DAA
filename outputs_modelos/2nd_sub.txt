@@ -1,0 +1,76 @@
+scikit-learn 1.9.1 | treino (10962, 232) | teste (3655, 232)
+Features: 210 numéricas + 22 nominais (one-hot)
+
+Validação cruzada (5 folds) - Macro F1:
+config     F1 validação  F1 treino | tempo
+A      0.4374 ± 0.0049     1.0000 | 8s   {'max_features': 'sqrt', 'min_samples_leaf': 1}
+B      0.4356 ± 0.0081     0.9893 | 7s   {'max_features': 'sqrt', 'min_samples_leaf': 3}
+C      0.4565 ± 0.0048     0.9864 | 12s   {'max_features': 0.2, 'min_samples_leaf': 3}
+D      0.4413 ± 0.0067     0.9894 | 9s   {'max_features': 'sqrt', 'min_samples_leaf': 3, 'class_weight': 'balanced_subsample'}
+
+Melhor: C {'max_features': 0.2, 'min_samples_leaf': 3} -> Macro F1 validação 0.4565 ± 0.0048
+Comparação com a 1st_sub (árvore de decisão, CV 0.4106): +0.0459
+Nota: no Random Forest o F1 de treino é sempre muito alto (as árvores crescem até ao fim); o que conta é o F1 de validação.
+
+Relatório por classe (out-of-fold):
+              precision    recall  f1-score   support
+
+       15-17      0.781     0.947     0.856       207
+       18-19      0.452     0.110     0.178       172
+       20-24      0.566     0.719     0.634       399
+       25-29      0.388     0.316     0.348       377
+       30-34      0.328     0.180     0.233       449
+       35-39      0.367     0.354     0.360       647
+       40-44      0.345     0.404     0.372       859
+       45-49      0.377     0.336     0.356       862
+       50-54      0.568     0.708     0.630       905
+       55-59      0.644     0.705     0.673      1014
+       60-64      0.607     0.649     0.627      1062
+       65-69      0.564     0.537     0.550      1040
+       70-74      0.379     0.490     0.427      1000
+       75-79      0.325     0.254     0.285       823
+       80-84      0.366     0.285     0.320       650
+         85+      0.517     0.419     0.463       496
+
+    accuracy                          0.480     10962
+   macro avg      0.473     0.463     0.457     10962
+weighted avg      0.470     0.480     0.469     10962
+
+Distância entre classe prevista e real: exata 48.0% | até 1 classe 85.2% | até 2 classes 95.6%
+
+Top 15 variáveis por importância (modelo final):
+num__HH_INACT                                                           0.0415
+num__PA7_NAC                                                            0.0256
+num__HH_ACT                                                             0.0224
+num__HATLEVEL                                                           0.0210
+nom__MAINSTAT_Reformado, com reforma antecipada ou cessou a atividade   0.0209
+num__BM2                                                                0.0200
+num__BM1                                                                0.0173
+num__IN15                                                               0.0169
+num__PC1D                                                               0.0167
+num__PC1A                                                               0.0165
+num__PC1C                                                               0.0150
+num__IN24                                                               0.0147
+num__PE9                                                                0.0129
+nom__MAINSTAT_Aluno, estudante, ou em estágio curricular                0.0124
+num__PC1B                                                               0.0118
+
+Submissão guardada em submissoes\2nd_sub.csv (3655 linhas)
+Distribuição das previsões no teste vs. esperado pelas proporções do treino:
+            previstas_teste  esperadas (proporção do treino)
+ 0 (15-17)               73                               69
+ 1 (18-19)               10                               57
+ 2 (20-24)              166                              133
+ 3 (25-29)              130                              126
+ 4 (30-34)               81                              150
+ 5 (35-39)              168                              216
+ 6 (40-44)              353                              286
+ 7 (45-49)              301                              287
+ 8 (50-54)              345                              302
+ 9 (55-59)              375                              338
+10 (60-64)              364                              354
+11 (65-69)              368                              347
+12 (70-74)              423                              333
+13 (75-79)              216                              274
+14 (80-84)              162                              217
+15 (85+)                120                              165

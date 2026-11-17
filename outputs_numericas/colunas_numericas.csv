@@ -1,0 +1,32 @@
+coluna,pct_numeros,n_numeros,n_texto,n_vazios_NaN,min,max,n_numeros_distintos,n_textos_distintos,valores_texto
+HHNBPERS_COD,99.6,10922,40,0,1.0,6.0,6,1,>=7:40
+IN29,99.5,10906,56,0,0.0,3.0,4,1,Sem resposta:56
+HHNBPERS_0_13_COD,99.2,10874,88,0,0.0,2.0,3,1,>=3:88
+HO12_COD,99.0,10854,108,0,0.0,24.0,25,2,>= 25:93 | Sem resposta:15
+PE9,98.8,10826,136,0,0.0,2400.0,164,1,Sem resposta:136
+PE2,98.7,10820,142,0,0.0,7.0,8,1,Sem resposta:142
+HO34_COD,98.4,10792,170,0,0.0,55.0,39,2,Sem resposta:159 | >= 60:11
+PE6,98.4,10787,175,0,0.0,7.0,8,1,Sem resposta:175
+PE4,98.1,10753,209,0,0.0,7.0,8,1,Sem resposta:209
+PE8,98.0,10748,214,0,0.0,7.0,8,1,Sem resposta:214
+BM1,98.0,10747,215,0,130.0,205.0,65,1,Sem resposta:215
+BM2,97.3,10664,298,0,32.0,150.0,101,1,Sem resposta:298
+AM3,74.5,8168,2794,0,0.0,12.0,13,2,Não aplicável:2682 | Sem resposta:112
+DH2,66.3,7272,3690,0,1.0,20.0,15,2,Não aplicável:3619 | Sem resposta:71
+AM5,47.9,5255,5707,0,0.0,20.0,15,2,Não aplicável:5637 | Sem resposta:70
+IN57,38.5,4216,6746,0,1.0,1580.0,142,2,Não aplicável:6204 | Sem resposta:542
+DH4,36.1,3956,7006,0,1.0,20.0,14,2,Não aplicável:6920 | Sem resposta:86
+IN47,29.9,3273,7689,0,6.0,78.0,50,2,Não aplicável:7553 | Sem resposta:136
+PE7,26.2,2873,8089,0,10.0,3000.0,100,2,Não aplicável:7960 | Sem resposta:129
+PA1,22.2,2434,8528,0,2018.0,201912.0,16,3,Nunca:6215 | Há mais de 1 ano:2203 | Sem resposta:110
+IN45,20.4,2232,8730,0,9.0,88.0,71,2,Não aplicável:8599 | Sem resposta:131
+IN55,17.6,1928,9034,0,2.0,7000.0,133,2,Não aplicável:8737 | Sem resposta:297
+SK2,13.8,1514,9448,0,0.0,60.0,35,2,Não aplicável:9430 | Sem resposta:18
+IN24,13.5,1476,9486,0,1969.0,2019.0,41,3,Não aplicável:9439 | Gravidez sem termo (n.a.):42 | Sem resposta:5
+IN2,13.1,1433,9529,0,1.0,61.0,54,2,Não aplicável:9495 | Sem resposta:34
+IN26,12.1,1329,9633,0,0.0,32.0,26,3,Não aplicável:9469 | Sem resposta:159 | 33 ou mais:5
+IN3,11.6,1273,9689,0,1.0,74.0,63,2,Não aplicável:9592 | Sem resposta:97
+IN25,9.0,985,9977,0,0.0,52.0,41,3,Não aplicável:9928 | Sem resposta:34 | 53 ou mais:15
+IN56,8.7,949,10013,0,1.0,1500.0,118,2,Não aplicável:9776 | Sem resposta:237
+IN59,7.7,844,10118,0,1.0,8000.0,60,2,Não aplicável:9957 | Sem resposta:161
+IN4,6.8,746,10216,0,1.0,80.0,68,2,Não aplicável:10207 | Sem resposta:9

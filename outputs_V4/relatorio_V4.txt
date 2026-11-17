@@ -1,0 +1,63 @@
+
+==========================================================================================
+TREINO: dados\dataset_train_V3.csv  (10962 linhas x 237 colunas)
+==========================================================================================
+PL1    NaN=   22 (códigos/especiais->NaN    22) | 0:3904 1:7036
+PL3    NaN=   13 (códigos/especiais->NaN    13) | 0:10578 1:371
+IN11   NaN=10574 (códigos/especiais->NaN 10574) | 0:279 1:109
+SS2    NaN= 1019 (códigos/especiais->NaN  1019) | 0:111 1:208 2:3370 3:6254
+PE1    NaN=   94 (códigos/especiais->NaN    94) | 0:698 1:5659 2:3766 3:745
+IN43   NaN=   41 (códigos/especiais->NaN    41) | 0:6790 1:2363 2:236 3:1532
+AL1    NaN=   99 (códigos/especiais->NaN    99) | 0:3072 1:889 2:1245 3:694 4:811 5:1287 6:491 7:297 8:2077
+AL6    NaN= 4176 (códigos/especiais->NaN  4176) | 0:1761 1:2116 2:1432 3:667 4:387 5:222 6:66 7:27 8:108
+IN18   NaN=   48 (códigos/especiais->NaN    48) | 0:551 1:102 2:515 3:2165 4:4780 5:2801
+UN1A   NaN=   65 (códigos/especiais->NaN    65) | 0:1713 1:6475 2:2709
+UN1B   NaN=   48 (códigos/especiais->NaN    48) | 0:1696 1:8712 2:506
+UN2A   NaN=   89 (códigos/especiais->NaN    89) | 0:3669 1:6128 2:1076
+UN2B   NaN=   95 (códigos/especiais->NaN    95) | 0:4618 1:4173 2:2076
+UN2C   NaN=   73 (códigos/especiais->NaN    73) | 0:3066 1:7176 2:647
+UN2D   NaN=   81 (códigos/especiais->NaN    81) | 0:9832 1:768 2:281
+PA1    NaN=  161 | 0:2354 1:2232 2:6215
+         datas AAAAMM: 2383
+           -> nos 12 meses: 2354
+           -> há mais de 12 meses: 29
+           -> posteriores à entrevista (-> NaN): 0
+         só o ano AAAA (ambíguo -> NaN): 51
+
+Removidas: COUNTRY, IN13
+Colunas que continuam em texto (22, todas nominais): NUTS1, REGION, NUTS2_AG, BIRTHPLACE_COD, CITIZEN_COD, BIRTHPLACEFATH_COD, BIRTHPLACEMOTH_COD, MARSTALEGAL, MAINSTAT, JOBSTAT_COD, JOBISCO_COD, LOCNACE_COD, HHTYPE, IN5, IN16, IN17, IN62, IN21, IN22, IN44, IN49, IN14
+Dimensão final: 10962 linhas x 235 colunas
+Guardado em dados\dataset_train_V4.csv
+
+==========================================================================================
+TESTE: dados\dataset_test_V3.csv  (3655 linhas x 236 colunas)
+==========================================================================================
+PL1    NaN=    6 (códigos/especiais->NaN     6) | 0:1263 1:2386
+PL3    NaN=    6 (códigos/especiais->NaN     6) | 0:3528 1:121
+IN11   NaN= 3522 (códigos/especiais->NaN  3522) | 0:95 1:38
+SS2    NaN=  333 (códigos/especiais->NaN   333) | 0:30 1:74 2:1136 3:2082
+PE1    NaN=   30 (códigos/especiais->NaN    30) | 0:210 1:1919 2:1231 3:265
+IN43   NaN=   11 (códigos/especiais->NaN    11) | 0:2246 1:796 2:68 3:534
+AL1    NaN=   22 (códigos/especiais->NaN    22) | 0:992 1:286 2:427 3:204 4:313 5:416 6:177 7:111 8:707
+AL6    NaN= 1346 (códigos/especiais->NaN  1346) | 0:607 1:701 2:496 3:212 4:133 5:77 6:27 7:11 8:45
+IN18   NaN=   13 (códigos/especiais->NaN    13) | 0:200 1:30 2:176 3:723 4:1584 5:929
+UN1A   NaN=   21 (códigos/especiais->NaN    21) | 0:560 1:2204 2:870
+UN1B   NaN=   17 (códigos/especiais->NaN    17) | 0:570 1:2910 2:158
+UN2A   NaN=   23 (códigos/especiais->NaN    23) | 0:1231 1:2039 2:362
+UN2B   NaN=   25 (códigos/especiais->NaN    25) | 0:1524 1:1438 2:668
+UN2C   NaN=   20 (códigos/especiais->NaN    20) | 0:990 1:2441 2:204
+UN2D   NaN=   21 (códigos/especiais->NaN    21) | 0:3227 1:299 2:108
+PA1    NaN=   45 | 0:806 1:750 2:2054
+         datas AAAAMM: 818
+           -> nos 12 meses: 806
+           -> há mais de 12 meses: 12
+           -> posteriores à entrevista (-> NaN): 0
+         só o ano AAAA (ambíguo -> NaN): 16
+
+Removidas: COUNTRY, IN13
+Colunas que continuam em texto (22, todas nominais): NUTS1, REGION, NUTS2_AG, BIRTHPLACE_COD, CITIZEN_COD, BIRTHPLACEFATH_COD, BIRTHPLACEMOTH_COD, MARSTALEGAL, MAINSTAT, JOBSTAT_COD, JOBISCO_COD, LOCNACE_COD, HHTYPE, IN5, IN16, IN17, IN62, IN21, IN22, IN44, IN49, IN14
+Dimensão final: 3655 linhas x 234 colunas
+Guardado em dados\dataset_test_V4.csv
+
+Verificação: treino e teste têm as mesmas colunas, pela mesma ordem (exceto AGE_RANGE).
+Os ficheiros de entrada (originais, V2 e V3) não foram alterados.

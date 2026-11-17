@@ -1,0 +1,82 @@
+
+==========================================================================================
+TREINO: dados\dataset_train.csv  (10962 linhas x 237 colunas)
+==========================================================================================
+                   texto→NaN  truncados  NaN original  NaN final  min  max       formato
+coluna                                                                                  
+HHNBPERS_COD               0         40             0          0    1    7        número
+HHNBPERS_0_13_COD          0         88             0          0    0    3        número
+IN29                      56          0             0         56    0    3        número
+HO12_COD                  15         93             0         15    0   25        número
+HO34_COD                 159         11             0        159    0   60        número
+PE2                      142          0             0        142    0    7        número
+PE4                      209          0             0        209    0    7        número
+PE6                      175          0             0        175    0    7        número
+PE8                      214          0             0        214    0    7        número
+BM1                      215          0             0        215  130  205        número
+BM2                      298          0             0        298   32  150        número
+AM3                     2794          0             0       2794    0   12        número
+AM5                     5707          0             0       5707    0   20        número
+DH2                     3690          0             0       3690    1   20        número
+DH4                     7006          0             0       7006    1   20        número
+IN57                    6746          0             0       6746    1 1580        número
+IN47                    7689          0             0       7689    6   78        número
+IN45                    8730          0             0       8730    9   88        número
+IN55                    9034          0             0       9034    2 7000        número
+IN56                   10013          0             0      10013    1 1500        número
+IN59                   10118          0             0      10118    1 8000        número
+SK2                     9448          0             0       9448    0   60        número
+IN24                    9486          0             0       9486 1969 2019        número
+IN2                     9529          0             0       9529    1   61        número
+IN3                     9689          0             0       9689    1   74        número
+IN4                    10216          0             0      10216    1   80        número
+IN25                    9962         15             0       9962    0   53        número
+IN26                    9628          5             0       9628    0   33        número
+PE7                     8089          0             0       8089   10 1800  HHMM→minutos
+PE9                      136          0             0        136    0 1440  HHMM→minutos
+
+Colunas convertidas: 30  |  restantes 207 colunas inalteradas
+Guardado em dados\dataset_train_V2.csv
+
+==========================================================================================
+TESTE: dados\dataset_test_X.csv  (3655 linhas x 236 colunas)
+==========================================================================================
+                   texto→NaN  truncados  NaN original  NaN final  min  max       formato
+coluna                                                                                  
+HHNBPERS_COD               0         11             0          0    1    7        número
+HHNBPERS_0_13_COD          0         32             0          0    0    3        número
+IN29                      15          0             0         15    0    3        número
+HO12_COD                   7         38             0          7    0   25        número
+HO34_COD                  62          6             0         62    0   60        número
+PE2                       37          0             0         37    0    7        número
+PE4                       61          0             0         61    0    7        número
+PE6                       47          0             0         47    0    7        número
+PE8                       70          0             0         70    0    7        número
+BM1                       74          0             0         74  135  199        número
+BM2                       92          0             0         92   35  148        número
+AM3                      952          0             0        952    0   12        número
+AM5                     1873          0             0       1873    0   12        número
+DH2                     1223          0             0       1223    1   20        número
+DH4                     2281          0             0       2281    1   12        número
+IN57                    2262          0             0       2262    2  900        número
+IN47                    2515          0             0       2515    7   70        número
+IN45                    2908          0             0       2908   10   80        número
+IN55                    3031          0             0       3031    2 2000        número
+IN56                    3377          0             0       3377    2  500        número
+IN59                    3399          0             0       3399    1  600        número
+SK2                     3124          0             0       3124    0   60        número
+IN24                    3182          0             0       3182 1981 2019        número
+IN2                     3184          0             0       3184    1   60        número
+IN3                     3229          0             0       3229    1   75        número
+IN4                     3414          0             0       3414    1   89        número
+IN25                    3326          3             0       3326    1   53        número
+IN26                    3212          2             0       3212    1   33        número
+PE7                     2684          0             0       2684   10 1800  HHMM→minutos
+PE9                       43          0             0         43    0 1380  HHMM→minutos
+
+Colunas convertidas: 30  |  restantes 206 colunas inalteradas
+Guardado em dados\dataset_test_V2.csv
+
+Verificação: treino e teste têm as mesmas colunas, pela mesma ordem (exceto AGE_RANGE).
+
+Os ficheiros originais não foram alterados.

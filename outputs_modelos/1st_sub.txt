@@ -1,0 +1,106 @@
+scikit-learn 1.9.1 | treino (10962, 232) | teste (3655, 232)
+Features: 210 numéricas + 22 nominais (one-hot) | excluídas: ['PID', 'HHID', 'AGE_RANGE']
+
+Referência (prever sempre a classe mais frequente): Macro F1 = 0.0110
+
+GridSearchCV: 400 configurações x 5 folds (pode demorar alguns minutos)...
+Concluído em 1.5 min
+
+Top 15 configurações (Macro F1):
+class_weight criterion max_depth max_features min_samples_leaf  f1_val  f1_val_std  f1_treino
+        None   entropy         8         None               10  0.4106      0.0109     0.4835
+        None      gini        12         None               40  0.4079      0.0129     0.4918
+        None      gini      None         None               40  0.4077      0.0124     0.4963
+        None      gini        12         None               20  0.4077      0.0089     0.5470
+        None   entropy        10         None               10  0.4076      0.0092     0.5557
+        None      gini      None         None               20  0.4067      0.0082     0.5648
+    balanced   entropy        12         None               40  0.4053      0.0066     0.4780
+        None      gini        10         None               20  0.4052      0.0085     0.5204
+    balanced   entropy      None         None               40  0.4045      0.0050     0.4788
+    balanced      gini        10         None               10  0.4043      0.0152     0.5626
+        None   entropy        10         None               40  0.4042      0.0090     0.4724
+        None   entropy        12         None               40  0.4040      0.0091     0.4791
+    balanced   entropy        10         None               40  0.4040      0.0072     0.4713
+    balanced      gini         8         None               10  0.4039      0.0112     0.4984
+        None   entropy      None         None               40  0.4038      0.0088     0.4794
+
+Efeito de cada hiperparâmetro (melhor F1 de validação obtido com cada valor):
+   class_weight: None=0.4106 | balanced=0.4053
+   criterion: entropy=0.4106 | gini=0.4079
+   max_depth: 8=0.4106 | 12=0.4079 | None=0.4077 | 10=0.4076 | 6=0.3836
+   max_features: None=0.4106 | 0.5=0.4028 | 0.3=0.4012 | sqrt=0.3174
+   min_samples_leaf: 10=0.4106 | 40=0.4079 | 20=0.4077 | 5=0.4034 | 1=0.4026
+
+Melhor configuração: {'class_weight': None, 'criterion': 'entropy', 'max_depth': 8, 'max_features': None, 'min_samples_leaf': 10}
+   Macro F1 validação = 0.4106 ± 0.0109 (treino 0.4835)
+   Versão anterior: 0.4026 ± 0.0072 (treino 0.5181) -> ganho de +0.0080
+
+Macro F1 out-of-fold: 0.4142
+
+Relatório por classe (out-of-fold):
+              precision    recall  f1-score   support
+
+       15-17      0.765     0.899     0.827       207
+       18-19      0.420     0.273     0.331       172
+       20-24      0.509     0.584     0.544       399
+       25-29      0.296     0.289     0.293       377
+       30-34      0.282     0.245     0.262       449
+       35-39      0.349     0.275     0.308       647
+       40-44      0.305     0.361     0.331       859
+       45-49      0.320     0.231     0.268       862
+       50-54      0.495     0.638     0.557       905
+       55-59      0.594     0.734     0.657      1014
+       60-64      0.575     0.482     0.525      1062
+       65-69      0.489     0.479     0.484      1040
+       70-74      0.335     0.431     0.377      1000
+       75-79      0.289     0.216     0.247       823
+       80-84      0.276     0.278     0.277       650
+         85+      0.404     0.294     0.341       496
+
+    accuracy                          0.423     10962
+   macro avg      0.419     0.419     0.414     10962
+weighted avg      0.416     0.423     0.415     10962
+
+Distância entre classe prevista e real: exata 42.3% | até 1 classe 80.6% | até 2 classes 93.2%
+
+Top 20 variáveis por importância (modelo final):
+num__PC1A                                                               0.4565
+nom__MAINSTAT_Reformado, com reforma antecipada ou cessou a atividade   0.0923
+num__HH_INACT                                                           0.0866
+nom__MAINSTAT_Aluno, estudante, ou em estágio curricular                0.0687
+nom__MARSTALEGAL_Solteiro                                               0.0350
+num__PA7_NAC                                                            0.0337
+num__HATLEVEL                                                           0.0295
+num__HH_ACT                                                             0.0288
+num__HHNBPERS_0_13_COD                                                  0.0237
+num__IN24                                                               0.0174
+num__PARTNERS                                                           0.0154
+nom__HHTYPE_Casal com pelo menos um filho < 25 anos                     0.0107
+num__HA2                                                                0.0088
+nom__MARSTALEGAL_Viúvo                                                  0.0087
+nom__IN22_Está na menopausa                                             0.0076
+nom__JOBISCO_COD_Não aplicável                                          0.0048
+num__BM2                                                                0.0045
+nom__HHTYPE_Agregado unipessoal                                         0.0039
+num__HHNBPERS_COD                                                       0.0037
+nom__JOBSTAT_COD_Não aplicável                                          0.0036
+
+Submissão guardada em submissoes\1st_sub.csv (3655 linhas, colunas ['RowId', 'AGE_RANGE'])
+Distribuição das previsões no teste:
+AGE_RANGE
+0      53
+1      61
+2     199
+3      56
+4      69
+5     212
+6     330
+7     161
+8     487
+9     425
+10    291
+11    371
+12    360
+13    242
+14    199
+15    139
