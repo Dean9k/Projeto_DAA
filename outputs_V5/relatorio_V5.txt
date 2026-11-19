@@ -1,0 +1,50 @@
+
+==========================================================================================
+TREINO: dados\dataset_train_V4.csv (235 colunas) -> dados\dataset_train_V5.csv (250 colunas)
+==========================================================================================
+                                grupo  pct_NaN   min  mediana   max  spearman_idade
+hh_posicao                 estrutural     0.00  1.00     1.00  5.00           -0.35
+filtro_55mais              estrutural     0.00  0.00     1.00  1.00            0.86
+filtro_reprodutivo         estrutural     0.00  0.00     0.00  1.00           -0.54
+mulher_55                  estrutural     0.00  0.00     0.00  1.00           -0.00
+anos_desde_parto               perfil    86.54  0.00    13.00 50.00            0.81
+idade_minima                   perfil    56.07  7.00    27.00 88.00            0.44
+n_doencas_cronicas             perfil     0.71  0.00     2.00 13.00            0.53
+soma_limitacoes                perfil     0.21  0.00     1.00 22.00            0.53
+soma_cuidados_pessoais         perfil    44.53  0.00     0.00 18.00            0.30
+soma_tarefas_domesticas        perfil    44.53  0.00     0.00 21.00            0.41
+n_tarefas_com_dificuldade      perfil    44.53  0.00     0.00  7.00            0.41
+phq8                           perfil     1.26  0.00     2.00 24.00            0.21
+imc                            perfil     3.68 14.61    25.81 53.97            0.21
+adultos_agregado               perfil     0.00  1.00     2.00  7.00           -0.34
+prop_ativos_agregado           perfil     0.00  0.00     0.33  1.00           -0.61
+
+Verificações:
+   filtro_55mais = 1 -> classes [9, 10, 11, 12, 13, 14, 15]
+   mulher_55 = 1 -> 101 pessoas, classes [9]
+   Média de AGE_RANGE por hh_posicao: 1: 9.73 | 2: 8.40 | 3: 3.47 | 4: 3.38 | 5: 4.65
+Guardado em dados\dataset_train_V5.csv
+
+==========================================================================================
+TESTE: dados\dataset_test_V4.csv (234 colunas) -> dados\dataset_test_V5.csv (249 colunas)
+==========================================================================================
+                                grupo  pct_NaN   min  mediana   max
+hh_posicao                 estrutural     0.00  1.00     1.00  5.00
+filtro_55mais              estrutural     0.00  0.00     1.00  1.00
+filtro_reprodutivo         estrutural     0.00  0.00     0.00  1.00
+mulher_55                  estrutural     0.00  0.00     0.00  1.00
+anos_desde_parto               perfil    87.06  0.00    12.00 38.00
+idade_minima                   perfil    55.18  7.00    26.00 80.00
+n_doencas_cronicas             perfil     0.41  0.00     2.00 14.00
+soma_limitacoes                perfil     0.14  0.00     1.00 21.00
+soma_cuidados_pessoais         perfil    44.51  0.00     0.00 18.00
+soma_tarefas_domesticas        perfil    44.51  0.00     0.00 21.00
+n_tarefas_com_dificuldade      perfil    44.51  0.00     0.00  7.00
+phq8                           perfil     1.09  0.00     2.00 24.00
+imc                            perfil     3.69 15.35    25.78 54.36
+adultos_agregado               perfil     0.00  1.00     2.00  7.00
+prop_ativos_agregado           perfil     0.00  0.00     0.33  1.00
+Guardado em dados\dataset_test_V5.csv
+
+Verificação: treino e teste têm as mesmas colunas, pela mesma ordem (exceto AGE_RANGE).
+Os ficheiros de entrada (originais, V2, V3 e V4) não foram alterados.
